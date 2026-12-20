@@ -1,0 +1,16 @@
+{
+  "command": [
+    "CIFAR10实验/.venv/bin/python",
+    "verify_main_tables.py"
+  ],
+  "coverage": "44 probes and 16 embeddings, in-memory comparison of paired and neighbor tables",
+  "elapsed_seconds": 2.295,
+  "kind": "saved_predictions_statistics",
+  "log_redaction": "Removed the local workspace prefix from 3 warning paths before distribution.",
+  "log_sha256": "9e6a4eb2886f9b82cd104d8daaab7d0295e64fa0ea5af576b2030acc22fcbacb",
+  "name": "cifar_main",
+  "original_log_sha256": "be75578e33751400e6b7aa364164e38ff0414f3a27312532ee43ed8c5e4444d9",
+  "returncode": 0,
+  "start_utc": "2026-12-08T16:14:09.319672+00:00",
+  "workdir": "CIFAR10实验/方法学补试/核验记录"
+}

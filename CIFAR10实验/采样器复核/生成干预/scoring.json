@@ -1,0 +1,11 @@
+{
+  "outputs_sha256": "22ac026422e29b0c597a327a3d9a58c442017a815fb6430f425e3b523e4887ba",
+  "model_sha256": {
+    "cnn.pt": "5f2164f1325c23d1036b350a9f870fb7cf2953ff547b8c196b9ea2fc0d4ae3b3",
+    "hog_svm.joblib": "7581cebf0f149196ffaaafcc34d62ecc29ad68e3aeb7121ea044572fdcc01675",
+    "cifar10_resnet56-187c023a.pt": "187c023aee0c9cf3093a682d9447a538cbaf5489f7ae78a7df4edf2246ce380b"
+  },
+  "primary": "ResNet / ship_minus_plane / dose=1.0 / candidate_minus_mean_random",
+  "root_bootstrap_seed": 42,
+  "root_bootstrap_draws": 5000
+}

@@ -1,0 +1,51 @@
+{
+  "input_sha256": {
+    "笔记改进/同码接收/固定方案.md": "37bcb4d177740bcfb9bc9dae3b99590fe9ad37be7bbd57c4bcba25875fb3a872",
+    "笔记改进/同码接收/receiver.py": "5a9d210ff27529d972a1adaa5827598938bf8c87e6737bb3d6825beaa2397db1",
+    "evaluate.py": "cb233cb799d3e0daf6fd205a2b29d5b4b78630f0f47c0e75e47364b5c233c405",
+    "信道对照/channel_control.py": "c67ba136117edea68b75b4ee68ebcf7d007778e18958c52dc8a052de219c60a3",
+    "信道对照/predictions.npz": "f56cf5e31452acb31a91c997e98b2fca9aa98d12f91d21fa94413a7b6efc6519",
+    "results/features64.npz": "b937c0584986a0e8f3c01185ab148e47d6622bfbe4e95c5084fd46fbe4ed8ac2",
+    "results/split.npz": "d1bdc08e86b4e24a68eeed50395be9078271d3c95cd851afa91c108130ce211b"
+  },
+  "methods": [
+    "direct",
+    "same_capacity_ce",
+    "feature_restore"
+  ],
+  "training": [
+    "clean",
+    "matched"
+  ],
+  "snr_db": [
+    0,
+    5,
+    10,
+    20
+  ],
+  "bits": 8,
+  "dims": 64,
+  "test_draws": [
+    142,
+    143,
+    144,
+    145,
+    146
+  ],
+  "train_noise_seed": 30142,
+  "validation_noise_seed": 40142,
+  "main_fit_seed": 42,
+  "extra_fit_seeds_at_matched_0": [
+    73,
+    91
+  ],
+  "bootstrap_seed": 66542,
+  "bootstrap_repeats": 2000,
+  "torch": "2.14.1",
+  "numpy": "2.5.4",
+  "parameter_counts": [
+    9610,
+    26186,
+    26186
+  ]
+}

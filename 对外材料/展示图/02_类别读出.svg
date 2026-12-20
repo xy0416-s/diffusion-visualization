@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="648pt" height="403.2pt" viewBox="0 0 648 403.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T01:13:59.409581</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 403.2 
+L 648 403.2 
+L 648 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 181.44 280.6272 
+L 589.68 280.6272 
+L 589.68 141.5232 
+L 181.44 141.5232 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 181.44 280.6272 
+L 181.44 141.5232 
+" clip-path="url(#ped09b7f382)" style="fill: none; stroke: #d8e1e4; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <!-- $\mathdefault{0}$ -->
+      <g style="fill: #435b67" transform="translate(178.92 295.3672)">
+       <text>
+        <tspan x="0" y="-0.703125" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">0</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 263.088 280.6272 
+L 263.088 141.5232 
+" clip-path="url(#ped09b7f382)" style="fill: none; stroke: #d8e1e4; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <!-- $\mathdefault{20}$ -->
+      <g style="fill: #435b67" transform="translate(258.093 295.3672)">
+       <text>
+        <tspan x="0" y="-0.703125" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">2</tspan>
+        <tspan x="4.986038" y="-0.703125" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">0</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 344.736 280.6272 
+L 344.736 141.5232 
+" clip-path="url(#ped09b7f382)" style="fill: none; stroke: #d8e1e4; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <!-- $\mathdefault{40}$ -->
+      <g style="fill: #435b67" transform="translate(339.741 295.3672)">
+       <text>
+        <tspan x="0" y="-0.703125" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">4</tspan>
+        <tspan x="4.986038" y="-0.703125" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">0</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 426.384 280.6272 
+L 426.384 141.5232 
+" clip-path="url(#ped09b7f382)" style="fill: none; stroke: #d8e1e4; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <!-- $\mathdefault{60}$ -->
+      <g style="fill: #435b67" transform="translate(421.389 295.3672)">
+       <text>
+        <tspan x="0" y="-0.6875" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">6</tspan>
+        <tspan x="4.986038" y="-0.6875" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">0</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 508.032 280.6272 
+L 508.032 141.5232 
+" clip-path="url(#ped09b7f382)" style="fill: none; stroke: #d8e1e4; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <!-- $\mathdefault{80}$ -->
+      <g style="fill: #435b67" transform="translate(503.037 295.3672)">
+       <text>
+        <tspan x="0" y="-0.703125" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">8</tspan>
+        <tspan x="4.986038" y="-0.703125" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">0</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 589.68 280.6272 
+L 589.68 141.5232 
+" clip-path="url(#ped09b7f382)" style="fill: none; stroke: #d8e1e4; stroke-width: 0.75; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_6">
+      <!-- $\mathdefault{100}$ -->
+      <g style="fill: #435b67" transform="translate(582.165 295.3672)">
+       <text>
+        <tspan x="0" y="-0.703125" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">1</tspan>
+        <tspan x="4.986038" y="-0.703125" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">0</tspan>
+        <tspan x="9.972076" y="-0.703125" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">0</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 10px; font-family: 'Heiti SC', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #182a38" x="385.56" y="313.367825" transform="rotate(-0 385.56 313.367825)">测试集类别预测准确率（%）</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13"/>
+     <g id="text_8">
+      <text style="font-size: 9px; font-family: 'Heiti SC', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #435b67" x="174.44" y="168.5772" transform="rotate(-0 174.44 168.5772)">原始 DDPM 特征</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_14"/>
+     <g id="text_9">
+      <text style="font-size: 9px; font-family: 'Heiti SC', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #435b67" x="174.44" y="214.9452" transform="rotate(-0 174.44 214.9452)">第二个 DDPM 特征</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_15"/>
+     <g id="text_10">
+      <text style="font-size: 9px; font-family: 'Heiti SC', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #435b67" x="174.44" y="261.3132" transform="rotate(-0 174.44 261.3132)">带噪像素</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_16">
+    <path d="M 181.44 164.7072 
+L 508.84848 164.7072 
+" clip-path="url(#ped09b7f382)" style="fill: none; stroke: #007283; stroke-opacity: 0.55; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 508.84848 164.7072 
+" clip-path="url(#ped09b7f382)" style="fill: none; stroke: #007283; stroke-width: 1.2; stroke-linecap: square"/>
+    <defs>
+     <path id="mbd48f1b278" d="M 0 3.75 
+C 0.994512 3.75 1.948425 3.354876 2.65165 2.65165 
+C 3.354876 1.948425 3.75 0.994512 3.75 0 
+C 3.75 -0.994512 3.354876 -1.948425 2.65165 -2.65165 
+C 1.948425 -3.354876 0.994512 -3.75 0 -3.75 
+C -0.994512 -3.75 -1.948425 -3.354876 -2.65165 -2.65165 
+C -3.354876 -1.948425 -3.75 -0.994512 -3.75 0 
+C -3.75 0.994512 -3.354876 1.948425 -2.65165 2.65165 
+C -1.948425 3.354876 -0.994512 3.75 0 3.75 
+z
+" style="stroke: #007283"/>
+    </defs>
+    <g clip-path="url(#ped09b7f382)">
+     <use xlink:href="#mbd48f1b278" x="508.84848" y="164.7072" style="fill: #007283; stroke: #007283"/>
+    </g>
+   </g>
+   <g id="line2d_18">
+    <path d="M 181.44 211.0752 
+L 430.26228 211.0752 
+" clip-path="url(#ped09b7f382)" style="fill: none; stroke: #007283; stroke-opacity: 0.55; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 430.26228 211.0752 
+" clip-path="url(#ped09b7f382)" style="fill: none; stroke: #007283; stroke-width: 1.2; stroke-linecap: square"/>
+    <defs>
+     <path id="m6c54bf4028" d="M -3.75 3.75 
+L 3.75 3.75 
+L 3.75 -3.75 
+L -3.75 -3.75 
+z
+" style="stroke: #007283; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#ped09b7f382)">
+     <use xlink:href="#m6c54bf4028" x="430.26228" y="211.0752" style="fill: #007283; stroke: #007283; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_20">
+    <path d="M 181.44 257.4432 
+L 346.57308 257.4432 
+" clip-path="url(#ped09b7f382)" style="fill: none; stroke: #435b67; stroke-opacity: 0.55; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_21">
+    <path d="M 346.57308 257.4432 
+" clip-path="url(#ped09b7f382)" style="fill: none; stroke: #435b67; stroke-width: 1.2; stroke-linecap: square"/>
+    <defs>
+     <path id="mad1c1cbfb4" d="M -0 5.303301 
+L 5.303301 0 
+L 0 -5.303301 
+L -5.303301 -0 
+z
+" style="stroke: #435b67; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#ped09b7f382)">
+     <use xlink:href="#mad1c1cbfb4" x="346.57308" y="257.4432" style="fill: #435b67; stroke: #435b67; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 181.44 280.6272 
+L 589.68 280.6272 
+" style="fill: none; stroke: #d8e1e4; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB W6'; text-anchor: start; fill: #182a38" x="517.84848" y="168.5072" transform="rotate(-0 517.84848 168.5072)">80.20%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB W6'; text-anchor: start; fill: #182a38" x="439.26228" y="214.8752" transform="rotate(-0 439.26228 214.8752)">60.95%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB W6'; text-anchor: start; fill: #182a38" x="355.57308" y="261.2432" transform="rotate(-0 355.57308 261.2432)">40.45%</text>
+   </g>
+  </g>
+  <g id="line2d_22">
+   <path d="M 45.36 112.4928 
+L 615.6 112.4928 
+" style="fill: none; stroke: #d8e1e4; stroke-width: 0.75; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_23">
+   <path d="M 45.36 339.8976 
+L 615.6 339.8976 
+" style="fill: none; stroke: #d8e1e4; stroke-width: 0.75; stroke-linecap: square"/>
+  </g>
+  <g id="text_14">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB W6'; text-anchor: start; fill: #007283" x="45.36" y="25.8048" transform="rotate(-0 45.36 25.8048)">02   /   CIFAR-10     类别读出</text>
+  </g>
+  <g id="text_15">
+   <text style="font-weight: 700; font-size: 21px; font-family: 'Hiragino Sans GB W6'; text-anchor: start; fill: #182a38" x="45.36" y="66.9312" transform="rotate(-0 45.36 66.9312)">两个模型的中间特征都能读出类别</text>
+  </g>
+  <g id="text_16">
+   <text style="font-size: 11px; font-family: 'Heiti SC', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #435b67" x="45.36" y="95.9616" transform="rotate(-0 45.36 95.9616)">同一批 2,000 张测试图  ·  时间步 t = 100  ·  多层感知机探针</text>
+  </g>
+  <g id="text_17">
+   <text style="font-size: 9.3px; font-family: 'Heiti SC', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #435b67" x="45.36" y="364.0896" transform="rotate(-0 45.36 364.0896)">第二个模型比带噪像素高 20.50 个百分点（按图像配对的 95% 区间 18.05 至 22.90）。</text>
+  </g>
+  <g id="text_18">
+   <text style="font-size: 9.3px; font-family: 'Heiti SC', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #435b67" x="45.36" y="383.8464" transform="rotate(-0 45.36 383.8464)">比较限于所测时间步及空间分辨率匹配的上采样层。两个模型的架构和训练设置不同。</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="ped09b7f382">
+   <rect x="181.44" y="141.5232" width="408.24" height="139.104"/>
+  </clipPath>
+ </defs>
+</svg>

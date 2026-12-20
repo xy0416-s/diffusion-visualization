@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "frozen_before_replication": true,
+  "question": "Does the previous post-hoc positive conditional score contrast recur under the same screening rule in a new independent seed pool?",
+  "pool_size": 256,
+  "origin_seed_base": 4509000,
+  "suffix_seed_base": 5509000,
+  "sampler": "50-step leading DDPM fixed_small with original frozen google/ddpm-cifar10-32 weights",
+  "selection": "Frozen old CNN on neutral images. If P(ship)>P(plane), assign ship, otherwise plane. Within each stratum rank descending by its target probability and take 32. Break ties by increasing pool row ID.",
+  "unselected_comparison": "First 64 pool IDs fixed in advance. Eligible for the selected cohort. Overlap retained, no subtraction between cohorts.",
+  "intervention": "Same t=100 training-derived ship-minus-airplane direction and three norm-matched random directions seeded 871,872,873. One dose on up_blocks[1] at 15 grid positions 480 through 200 inclusive. Signs -1,+1 share per-root future noise.",
+  "scorer": "Frozen independent ResNet56, contrast in P(ship)-P(plane) from negative to positive dose in candidate minus mean of three random signed contrasts",
+  "primary": "Mean root-level contrast in the 32+32 target-screened cohort. Positive directional replication if the entire two-sided predeclared 95% interval is greater than 0.",
+  "secondary": "Unselected cohort, old-CNN strata, direct class transfers and coverage of neutral target classes are descriptive. No pooled or cross-cohort significance test.",
+  "bootstrap": {"seed": 5401, "draws": 5000, "selected": "sample roots within each 32-root stratum with replacement", "unselected": "sample 64 roots with replacement", "ci": [0.025,0.975]},
+  "limitations": "One new pool, checkpoint and fixed set of comparison directions. Root bootstrap is conditional on selection and does not capture pool-to-pool or human-label uncertainty."
+}

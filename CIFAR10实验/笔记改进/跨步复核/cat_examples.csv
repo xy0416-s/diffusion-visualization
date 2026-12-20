@@ -1,0 +1,17 @@
+status,official_id,actual,direct,centered
+became_wrong,51129,cat,cat,frog
+became_wrong,53280,cat,cat,dog
+became_wrong,53607,cat,cat,bird
+became_wrong,53835,cat,cat,frog
+became_wrong,54375,cat,cat,deer
+became_wrong,54457,cat,cat,frog
+became_wrong,55881,cat,cat,bird
+became_wrong,56175,cat,cat,frog
+stayed_correct,50068,cat,cat,cat
+stayed_correct,50077,cat,cat,cat
+stayed_correct,50127,cat,cat,cat
+stayed_correct,50176,cat,cat,cat
+stayed_correct,50251,cat,cat,cat
+stayed_correct,50320,cat,cat,cat
+stayed_correct,50367,cat,cat,cat
+stayed_correct,50434,cat,cat,cat

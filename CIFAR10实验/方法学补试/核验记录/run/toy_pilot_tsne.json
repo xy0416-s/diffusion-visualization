@@ -1,0 +1,16 @@
+{
+  "command": [
+    "样例实验/.venv/bin/python",
+    "tsne_projection.py",
+    "pilot_run_3500",
+    "--verify"
+  ],
+  "coverage": "pilot archive; regenerate two coordinates and figures from stored activations",
+  "elapsed_seconds": 4.427,
+  "kind": "fingerprints+projection_rebuild",
+  "log_sha256": "032997af88913cbe06b331ff683d0696a9bf594dca71d5f39520e2974be923cf",
+  "name": "toy_pilot_tsne",
+  "returncode": 0,
+  "start_utc": "2026-12-08T16:13:34.649631+00:00",
+  "workdir": "样例实验"
+}

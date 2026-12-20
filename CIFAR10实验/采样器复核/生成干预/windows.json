@@ -1,0 +1,10 @@
+{
+  "n_roots": 64,
+  "baseline_bit_equal": true,
+  "last_eight_rng_states_bit_equal": true,
+  "late_candidate_pixel_rms": {
+    "mean": 0.010419404494775198,
+    "low95": 0.00980971000839748,
+    "high95": 0.011031288081925335
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "device": "mps",
+  "dtype": "torch.float16",
+  "torch": "2.14.1",
+  "diffusers": "0.43.0",
+  "numpy": "2.5.4",
+  "sklearn": "1.9.1",
+  "platform": "macOS-26.7.1-arm64-arm-64bit",
+  "layer": "up_blocks[1]",
+  "t": 100,
+  "batch_size": 32,
+  "pca_seed": 42,
+  "seeds": {
+    "701": {
+      "state_sha256": "79a2bbde777573c31456ea3824c8b6edd543cd674b4114631655502d2162c67b",
+      "n_parameters": 35746307,
+      "pca_variance": 0.6636567115783691
+    },
+    "702": {
+      "state_sha256": "bf554d86b3ecfd049f9c7eda8dc4b13a8c89ea1f8aca733402cbf09d6c61e88e",
+      "n_parameters": 35746307,
+      "pca_variance": 0.709997296333313
+    },
+    "703": {
+      "state_sha256": "05bfbcad4ce06ef3e316ff76d3866d08240b7f91e9498052ff35afccc8daf818",
+      "n_parameters": 35746307,
+      "pca_variance": 0.7218899726867676
+    }
+  },
+  "inputs_sha256": {
+    "data/config.json": "49579448cd5728fb83f14186de12464eee143d2f5dccb11b8e13744d712eae9d",
+    "results/ddpm_100.npz": "541d49cdf92418022475c6f8d4c43190c9ea0422c4411163820013cbe95208a2",
+    "results/split.npz": "d1bdc08e86b4e24a68eeed50395be9078271d3c95cd851afa91c108130ce211b",
+    "requirements.lock.txt": "963a807538590cf3ab47eb80c429f5b87e8fefcc0511906eb739b972a7860cb3",
+    "\u9634\u6027\u5bf9\u7167/random_features.py": "ac102cd12cbd7bc88e2e2124eda187ce253df47d29d4b45da5365f471711c3ed"
+  },
+  "output_sha256": "dc7c26a72ec54151b2ad202dc4e0ea7e51a206133ce55ef622588b1016ca4fc6"
+}

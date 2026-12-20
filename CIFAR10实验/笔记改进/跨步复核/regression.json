@@ -1,0 +1,9 @@
+{
+  "up_100_0_from_archive": true,
+  "up_0_centered_from_archive": true,
+  "up_0_0_from_archive": true,
+  "up_100_0_fresh_feature_prediction_agreement": 1.0,
+  "up_0_centered_fresh_feature_prediction_agreement": 1.0,
+  "up_0_0_fresh_feature_prediction_agreement": 1.0,
+  "max_abs_feature_error_seed43": 0.0
+}

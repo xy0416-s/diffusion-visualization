@@ -1,0 +1,162 @@
+{
+  "protocol_sha256": "613ee17b1b4ad4c59fc4ef7f8fd337dcac979085abd6d834fed2aaf6640bbe11",
+  "dataset_unique_train": 50000,
+  "dataset_unique_test_excluding_train": 10000,
+  "cutoff_raw_squared_distance": 969916,
+  "cutoff_rgb_rms": 0.06968130501699109,
+  "groups": {
+    "calibration": {
+      "n": 1000,
+      "close": 10,
+      "exact": 0,
+      "close_rate": 0.01,
+      "close_rate_interval": null,
+      "median_full_train_rms": 0.16837484314908463,
+      "matched_train_closer": 473,
+      "matched_distance_ties": 0
+    },
+    "audit": {
+      "n": 1000,
+      "close": 8,
+      "exact": 0,
+      "close_rate": 0.008,
+      "close_rate_interval": [
+        0.003459976165329311,
+        0.015702049176074682
+      ],
+      "median_full_train_rms": 0.16417626045794437,
+      "matched_train_closer": 522,
+      "matched_distance_ties": 0
+    },
+    "copy_control": {
+      "n": 32,
+      "close": 32,
+      "exact": 32,
+      "close_rate": 1.0,
+      "close_rate_interval": null,
+      "median_full_train_rms": 0.0,
+      "matched_train_closer": 32,
+      "matched_distance_ties": 0
+    },
+    "perturbed_control": {
+      "n": 32,
+      "close": 32,
+      "exact": 0,
+      "close_rate": 1.0,
+      "close_rate_interval": null,
+      "median_full_train_rms": 0.003919972599313674,
+      "matched_train_closer": 32,
+      "matched_distance_ties": 0
+    },
+    "small50": {
+      "n": 64,
+      "close": 0,
+      "exact": 0,
+      "close_rate": 0.0,
+      "close_rate_interval": [
+        0.0,
+        0.05600908938663656
+      ],
+      "median_full_train_rms": 0.13772781606630113,
+      "matched_train_closer": 33,
+      "matched_distance_ties": 0
+    },
+    "native1000": {
+      "n": 64,
+      "close": 0,
+      "exact": 0,
+      "close_rate": 0.0,
+      "close_rate_interval": [
+        0.0,
+        0.05600908938663656
+      ],
+      "median_full_train_rms": 0.1605571193133421,
+      "matched_train_closer": 30,
+      "matched_distance_ties": 0
+    },
+    "large50": {
+      "n": 64,
+      "close": 0,
+      "exact": 0,
+      "close_rate": 0.0,
+      "close_rate_interval": [
+        0.0,
+        0.05600908938663656
+      ],
+      "median_full_train_rms": 0.1706673005812323,
+      "matched_train_closer": 31,
+      "matched_distance_ties": 0
+    },
+    "branch_800": {
+      "n": 256,
+      "close": 4,
+      "exact": 0,
+      "close_rate": 0.015625,
+      "close_rate_interval": null,
+      "median_full_train_rms": 0.1395282438574304,
+      "matched_train_closer": 130,
+      "matched_distance_ties": 0
+    },
+    "branch_480": {
+      "n": 256,
+      "close": 5,
+      "exact": 0,
+      "close_rate": 0.01953125,
+      "close_rate_interval": null,
+      "median_full_train_rms": 0.1400732345462024,
+      "matched_train_closer": 129,
+      "matched_distance_ties": 0
+    },
+    "branch_200": {
+      "n": 256,
+      "close": 8,
+      "exact": 0,
+      "close_rate": 0.03125,
+      "close_rate_interval": null,
+      "median_full_train_rms": 0.13672452686304024,
+      "matched_train_closer": 129,
+      "matched_distance_ties": 0
+    },
+    "branch_60": {
+      "n": 256,
+      "close": 2,
+      "exact": 0,
+      "close_rate": 0.0078125,
+      "close_rate_interval": null,
+      "median_full_train_rms": 0.13776248267344623,
+      "matched_train_closer": 129,
+      "matched_distance_ties": 0
+    }
+  },
+  "branch_contrasts": {
+    "same_index": {
+      "late_minus_early_excess": 0.8778521825396826,
+      "root_bootstrap_95": [
+        0.8167609493546162,
+        0.9308864045872658
+      ]
+    },
+    "same_index_and_both_close": {
+      "late_minus_early_excess": 0.0026351686507936505,
+      "root_bootstrap_95": [
+        0.0,
+        0.008002493786330236
+      ]
+    }
+  },
+  "state_nn_matches_final_out_of_64": {
+    "800": 0,
+    "480": 2,
+    "200": 38,
+    "60": 56
+  },
+  "inputs_sha256": {
+    "采样器复核/分叉与采样/small50.npz": "8fd3fe2e6c939866ac38d10ff34a8a0c1c4e02161246cf67749bddd89140e06d",
+    "采样器复核/分叉与采样/native1000.npz": "ad33d6df2f63df9eefe75b47aace25afe23b4a4db16ee9c4f40109fb2c5d699e",
+    "采样器复核/分叉与采样/large50.npz": "f03db884238bf8e23d76675bdb892386b848261deeed5f3a201085e06caf8941",
+    "采样器复核/分叉与采样/branches.npz": "e7e990833d084d4f84faabd07d65bd3679ac20de3af042c2767b6f25b5da61d9",
+    "采样器复核/分叉与采样/branch_states.npz": "995979ed82a68e32b9154379f543d783cc1e13488ccd1453b878614654e7362d",
+    "data/scheduler_config.json": "da5d9d26605d2aab854e8f2f2b26d3a407618de17b948bdb7d3846fb0561c7d3",
+    "data/cifar-10-binary.tar.gz": "c4a38c50a1bc5f3a1c5537f2155ab9d68f9f25eb1ed8d9ddda3db29a59bca1dd"
+  }
+}

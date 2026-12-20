@@ -1,0 +1,180 @@
+{
+  "device": "mps",
+  "dtype": "torch.float16",
+  "torch": "2.14.1",
+  "numpy": "2.5.4",
+  "alpha_bar": 0.8951413631439209,
+  "noise_seed": 630610,
+  "training_and_validation_order": "first 4000 archived train, next 1000 archived val; test excluded",
+  "function": "0.8*x+0.2 minus 0.8*x-0.2, identical epsilon per image index, pooled up_blocks[1]",
+  "batch": 32,
+  "protocol_sha256": "008a789cb3fb4aa691b9df5040e928b330ee984ffe06d9891cfd25e48803bcfe",
+  "archive_sha256": "57b3bbc48abdd2b60874790951dce730f143db883e012b27b26018e37359998a",
+  "script_sha256": "2b1e342eb3c8f97ff4cf772f168e0830e614d1be22f62bd3e9e76af2ffd01062",
+  "sources": {
+    "方法学补试/无关属性方向/protocol.json": "008a789cb3fb4aa691b9df5040e928b330ee984ffe06d9891cfd25e48803bcfe",
+    "data/diffusion_pytorch_model.safetensors": "1558dbe3fb093b0857d473e376b711eeda1b186c557be5e85b3a56300cd49f0f",
+    "data/config.json": "49579448cd5728fb83f14186de12464eee143d2f5dccb11b8e13744d712eae9d",
+    "data/scheduler_config.json": "da5d9d26605d2aab854e8f2f2b26d3a407618de17b948bdb7d3846fb0561c7d3",
+    "data/cifar-10-binary.tar.gz": "c4a38c50a1bc5f3a1c5537f2155ab9d68f9f25eb1ed8d9ddda3db29a59bca1dd",
+    "采样器复核/生成干预/outputs.npz": "22ac026422e29b0c597a327a3d9a58c442017a815fb6430f425e3b523e4887ba",
+    "results/ddpm_100.npz": "541d49cdf92418022475c6f8d4c43190c9ea0422c4411163820013cbe95208a2",
+    "results/split.npz": "d1bdc08e86b4e24a68eeed50395be9078271d3c95cd851afa91c108130ce211b",
+    "features.py": "4eaea8a41061a9cc6f4bae3a41f86d66d2dd002bb2a4ff43a4b3131815364acc"
+  },
+  "metrics": {
+    "training_pairs": 4000,
+    "validation_pairs": 1000,
+    "raw_norm": 21.488477532067506,
+    "target_norm": 130.6728822447418,
+    "matched_norm": 130.6728823001001,
+    "cosine_target_brightness": -0.1291276773080909,
+    "train_y_counts": [
+      400,
+      400,
+      400,
+      400,
+      400,
+      400,
+      400,
+      400,
+      400,
+      400
+    ],
+    "validation": {
+      "n": 1000,
+      "n_positive": 993,
+      "paired_positive_rate": 0.993,
+      "mean": 21.33950026859386,
+      "median": 21.383838307776124,
+      "sd": 7.309401481405409,
+      "range_2p5_97p5": [
+        5.393398443293436,
+        36.28129507732799
+      ]
+    },
+    "validation_by_class": {
+      "airplane": {
+        "n": 100,
+        "n_positive": 100,
+        "paired_positive_rate": 1.0,
+        "mean": 18.545189113168114,
+        "median": 19.472303090783896,
+        "sd": 7.179974682036322,
+        "range_2p5_97p5": [
+          3.925002659857007,
+          33.7652405979642
+        ]
+      },
+      "automobile": {
+        "n": 100,
+        "n_positive": 99,
+        "paired_positive_rate": 0.99,
+        "mean": 23.178128216266018,
+        "median": 23.692591691108987,
+        "sd": 7.221959988315939,
+        "range_2p5_97p5": [
+          2.482353915838369,
+          35.830973821759855
+        ]
+      },
+      "bird": {
+        "n": 100,
+        "n_positive": 100,
+        "paired_positive_rate": 1.0,
+        "mean": 19.226911749953484,
+        "median": 18.37634205227937,
+        "sd": 6.324880895216422,
+        "range_2p5_97p5": [
+          8.501795163999361,
+          36.5094873037948
+        ]
+      },
+      "cat": {
+        "n": 100,
+        "n_positive": 100,
+        "paired_positive_rate": 1.0,
+        "mean": 20.470428396762184,
+        "median": 20.289025729793337,
+        "sd": 6.378509179026285,
+        "range_2p5_97p5": [
+          10.23696873017268,
+          32.148197009669666
+        ]
+      },
+      "deer": {
+        "n": 100,
+        "n_positive": 100,
+        "paired_positive_rate": 1.0,
+        "mean": 23.64931424385955,
+        "median": 22.1861016862251,
+        "sd": 7.118782469043384,
+        "range_2p5_97p5": [
+          13.354932848189359,
+          39.14635323104279
+        ]
+      },
+      "dog": {
+        "n": 100,
+        "n_positive": 100,
+        "paired_positive_rate": 1.0,
+        "mean": 19.471749773754834,
+        "median": 19.640822152312616,
+        "sd": 6.695996118658695,
+        "range_2p5_97p5": [
+          7.07175331096114,
+          31.827339842620987
+        ]
+      },
+      "frog": {
+        "n": 100,
+        "n_positive": 100,
+        "paired_positive_rate": 1.0,
+        "mean": 22.214967955859347,
+        "median": 21.840087575130674,
+        "sd": 6.77904571305539,
+        "range_2p5_97p5": [
+          10.881278472856438,
+          35.9670021802314
+        ]
+      },
+      "horse": {
+        "n": 100,
+        "n_positive": 99,
+        "paired_positive_rate": 0.99,
+        "mean": 22.08563122596499,
+        "median": 22.23037449476065,
+        "sd": 6.797619989931463,
+        "range_2p5_97p5": [
+          11.43013136867997,
+          34.765162676965076
+        ]
+      },
+      "ship": {
+        "n": 100,
+        "n_positive": 97,
+        "paired_positive_rate": 0.97,
+        "mean": 21.856003944147798,
+        "median": 22.3572700737915,
+        "sd": 8.990037153269176,
+        "range_2p5_97p5": [
+          -0.22017934495671998,
+          36.18143743488165
+        ]
+      },
+      "truck": {
+        "n": 100,
+        "n_positive": 98,
+        "paired_positive_rate": 0.98,
+        "mean": 22.696678066202274,
+        "median": 22.647207417483063,
+        "sd": 7.568542597984987,
+        "range_2p5_97p5": [
+          9.173372517425868,
+          35.872043345816174
+        ]
+      }
+    },
+    "clean_pair_rgb_delta_0_1": 0.2
+  }
+}

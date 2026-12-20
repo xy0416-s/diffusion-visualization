@@ -1,0 +1,24 @@
+{
+  "t": 100,
+  "seeds": [
+    43,
+    44,
+    45
+  ],
+  "device_all_test_runs": "mps",
+  "dtype_all_test_runs": "torch.float16",
+  "archived_seed_prediction_agreement": {
+    "up": 1.0,
+    "pixels": 1.0
+  },
+  "archive_seed": 43,
+  "weights_sha256": "1558dbe3fb093b0857d473e376b711eeda1b186c557be5e85b3a56300cd49f0f",
+  "torch": "2.14.1",
+  "numpy": "2.5.4",
+  "n_test": 2000,
+  "mean_delta": 0.3863333333333333,
+  "paired_ci": [
+    0.3645,
+    0.4086666666666666
+  ]
+}

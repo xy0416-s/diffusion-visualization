@@ -1,0 +1,62 @@
+{
+  "weights_sha256": "187c023aee0c9cf3093a682d9447a538cbaf5489f7ae78a7df4edf2246ce380b",
+  "image_mean": [
+    0.4914,
+    0.4822,
+    0.4465
+  ],
+  "image_std": [
+    0.2023,
+    0.1994,
+    0.201
+  ],
+  "evaluator": "cifar10_resnet56",
+  "order": [
+    "airplane",
+    "automobile",
+    "bird",
+    "cat",
+    "deer",
+    "dog",
+    "frog",
+    "horse",
+    "ship",
+    "truck"
+  ],
+  "groups": {
+    "official": {
+      "n": 10000,
+      "correct": 9437,
+      "accuracy": 0.9437,
+      "recall": {
+        "airplane": 0.948,
+        "automobile": 0.971,
+        "bird": 0.925,
+        "cat": 0.882,
+        "deer": 0.96,
+        "dog": 0.9,
+        "frog": 0.965,
+        "horse": 0.961,
+        "ship": 0.966,
+        "truck": 0.959
+      }
+    },
+    "project": {
+      "n": 2000,
+      "correct": 1891,
+      "accuracy": 0.9455,
+      "recall": {
+        "airplane": 0.93,
+        "automobile": 0.985,
+        "bird": 0.91,
+        "cat": 0.895,
+        "deer": 0.935,
+        "dog": 0.9,
+        "frog": 0.98,
+        "horse": 0.965,
+        "ship": 0.97,
+        "truck": 0.985
+      }
+    }
+  }
+}

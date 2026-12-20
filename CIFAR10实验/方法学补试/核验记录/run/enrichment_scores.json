@@ -1,0 +1,15 @@
+{
+  "command": [
+    "CIFAR10实验/.venv/bin/python",
+    "conditional.py",
+    "--verify"
+  ],
+  "coverage": "256 neutral and 512 edited endpoint images; selection and paired strata, no new DDPM sampling",
+  "elapsed_seconds": 6.367,
+  "kind": "fingerprints+evaluator_rescore+cluster_statistics",
+  "log_sha256": "645af825e8880b4c3631420d0afe50c6648b1be77e6064c424f5828b03bf8423",
+  "name": "enrichment_scores",
+  "returncode": 0,
+  "start_utc": "2026-12-08T16:14:45.442170+00:00",
+  "workdir": "CIFAR10实验/采样器复核/目标富集"
+}

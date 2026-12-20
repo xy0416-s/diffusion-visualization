@@ -1,0 +1,581 @@
+{
+  "source": "paired, blinded visual judgments by AI subagents, no human responses",
+  "human_responses": 0,
+  "ai_family": "same model family; no claim of independent human or algorithmic replication",
+  "cifar_single": {
+    "status": "AI visual ratings only",
+    "submitted_by_sheet": [
+      96,
+      96
+    ],
+    "pending_by_sheet": [
+      0,
+      0
+    ],
+    "unclear_by_sheet": [
+      33,
+      35
+    ],
+    "observed_agreement": {
+      "n": 96,
+      "agreement": 0.8958333333333334,
+      "kappa": 0.8506766215585629,
+      "labels": [
+        "飞机",
+        "船",
+        "其他",
+        "无法判断"
+      ],
+      "confusion_a_rows_b_columns": [
+        [
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          16,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          33,
+          3
+        ],
+        [
+          0,
+          4,
+          0,
+          29
+        ]
+      ]
+    },
+    "primary_estimate": 0.0,
+    "primary_ci95": [
+      0.0,
+      0.0
+    ],
+    "all_root_missingness_bounds": [
+      -1.3958333333333333,
+      1.4375
+    ],
+    "complete_roots_by_stratum": [
+      6,
+      8
+    ],
+    "rating_sha256": {
+      "cifar_AI_V1.csv": "94fcc1008bd5dfb0038f79cf53847de993b05ac56287f7a1857e3334dec7b5d3",
+      "cifar_AI_V2.csv": "933bbaab554b9210624e804ac6b3161d6823012572ee57b5e496547c68c14958"
+    },
+    "per_root": [
+      {
+        "root": 0,
+        "stratum": 0,
+        "complete": true,
+        "candidate_endpoint_delta": 0.0,
+        "random871_endpoint_delta": 0.0,
+        "contrast": 0.0
+      },
+      {
+        "root": 21,
+        "stratum": 1,
+        "complete": false,
+        "candidate_endpoint_delta": null,
+        "random871_endpoint_delta": null,
+        "contrast": null
+      },
+      {
+        "root": 45,
+        "stratum": 1,
+        "complete": true,
+        "candidate_endpoint_delta": 0.0,
+        "random871_endpoint_delta": 0.0,
+        "contrast": 0.0
+      },
+      {
+        "root": 57,
+        "stratum": 0,
+        "complete": true,
+        "candidate_endpoint_delta": 0.0,
+        "random871_endpoint_delta": 0.0,
+        "contrast": 0.0
+      },
+      {
+        "root": 60,
+        "stratum": 1,
+        "complete": true,
+        "candidate_endpoint_delta": 0.0,
+        "random871_endpoint_delta": 0.0,
+        "contrast": 0.0
+      },
+      {
+        "root": 64,
+        "stratum": 1,
+        "complete": true,
+        "candidate_endpoint_delta": 0.0,
+        "random871_endpoint_delta": 0.0,
+        "contrast": 0.0
+      },
+      {
+        "root": 65,
+        "stratum": 1,
+        "complete": true,
+        "candidate_endpoint_delta": 0.0,
+        "random871_endpoint_delta": 0.0,
+        "contrast": 0.0
+      },
+      {
+        "root": 68,
+        "stratum": 0,
+        "complete": false,
+        "candidate_endpoint_delta": null,
+        "random871_endpoint_delta": null,
+        "contrast": null
+      },
+      {
+        "root": 98,
+        "stratum": 0,
+        "complete": true,
+        "candidate_endpoint_delta": 0.0,
+        "random871_endpoint_delta": 0.0,
+        "contrast": 0.0
+      },
+      {
+        "root": 113,
+        "stratum": 0,
+        "complete": false,
+        "candidate_endpoint_delta": null,
+        "random871_endpoint_delta": null,
+        "contrast": null
+      },
+      {
+        "root": 114,
+        "stratum": 1,
+        "complete": true,
+        "candidate_endpoint_delta": 0.0,
+        "random871_endpoint_delta": 0.0,
+        "contrast": 0.0
+      },
+      {
+        "root": 144,
+        "stratum": 1,
+        "complete": false,
+        "candidate_endpoint_delta": null,
+        "random871_endpoint_delta": null,
+        "contrast": null
+      },
+      {
+        "root": 160,
+        "stratum": 0,
+        "complete": false,
+        "candidate_endpoint_delta": null,
+        "random871_endpoint_delta": null,
+        "contrast": null
+      },
+      {
+        "root": 162,
+        "stratum": 1,
+        "complete": true,
+        "candidate_endpoint_delta": 0.0,
+        "random871_endpoint_delta": 0.0,
+        "contrast": 0.0
+      },
+      {
+        "root": 165,
+        "stratum": 0,
+        "complete": true,
+        "candidate_endpoint_delta": 0.0,
+        "random871_endpoint_delta": 0.0,
+        "contrast": 0.0
+      },
+      {
+        "root": 169,
+        "stratum": 0,
+        "complete": false,
+        "candidate_endpoint_delta": null,
+        "random871_endpoint_delta": null,
+        "contrast": null
+      },
+      {
+        "root": 179,
+        "stratum": 0,
+        "complete": false,
+        "candidate_endpoint_delta": null,
+        "random871_endpoint_delta": null,
+        "contrast": null
+      },
+      {
+        "root": 197,
+        "stratum": 1,
+        "complete": true,
+        "candidate_endpoint_delta": 0.0,
+        "random871_endpoint_delta": 0.0,
+        "contrast": 0.0
+      },
+      {
+        "root": 203,
+        "stratum": 0,
+        "complete": true,
+        "candidate_endpoint_delta": 0.0,
+        "random871_endpoint_delta": 0.0,
+        "contrast": 0.0
+      },
+      {
+        "root": 206,
+        "stratum": 1,
+        "complete": false,
+        "candidate_endpoint_delta": null,
+        "random871_endpoint_delta": null,
+        "contrast": null
+      },
+      {
+        "root": 213,
+        "stratum": 1,
+        "complete": true,
+        "candidate_endpoint_delta": 0.0,
+        "random871_endpoint_delta": 0.0,
+        "contrast": 0.0
+      },
+      {
+        "root": 226,
+        "stratum": 0,
+        "complete": false,
+        "candidate_endpoint_delta": null,
+        "random871_endpoint_delta": null,
+        "contrast": null
+      },
+      {
+        "root": 244,
+        "stratum": 1,
+        "complete": false,
+        "candidate_endpoint_delta": null,
+        "random871_endpoint_delta": null,
+        "contrast": null
+      },
+      {
+        "root": 254,
+        "stratum": 0,
+        "complete": true,
+        "candidate_endpoint_delta": 0.0,
+        "random871_endpoint_delta": 0.0,
+        "contrast": 0.0
+      }
+    ]
+  },
+  "cifar_grid_sensitivity": {
+    "status": "AI visual ratings only",
+    "submitted_by_sheet": [
+      96,
+      96
+    ],
+    "pending_by_sheet": [
+      0,
+      0
+    ],
+    "unclear_by_sheet": [
+      33,
+      24
+    ],
+    "observed_agreement": {
+      "n": 96,
+      "agreement": 0.90625,
+      "kappa": 0.8672403196066379,
+      "labels": [
+        "飞机",
+        "船",
+        "其他",
+        "无法判断"
+      ],
+      "confusion_a_rows_b_columns": [
+        [
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          19,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          36,
+          0
+        ],
+        [
+          4,
+          1,
+          4,
+          24
+        ]
+      ]
+    },
+    "primary_estimate": 0.0,
+    "primary_ci95": [
+      0.0,
+      0.0
+    ],
+    "all_root_missingness_bounds": [
+      -1.1666666666666665,
+      1.2083333333333333
+    ],
+    "complete_roots_by_stratum": [
+      6,
+      9
+    ],
+    "rating_sha256": {
+      "cifar_AI_A.csv": "ebeb6e6626203c0becae88a81ae8207a136bec9c494bddc9141f17de11c30f78",
+      "cifar_AI_B.csv": "03503c52b6766c3278d3e36758a295354e916dc39b2cdbe2e925cb73bef56e2b"
+    },
+    "per_root": [
+      {
+        "root": 0,
+        "stratum": 0,
+        "complete": true,
+        "candidate_endpoint_delta": 0.0,
+        "random871_endpoint_delta": 0.0,
+        "contrast": 0.0
+      },
+      {
+        "root": 21,
+        "stratum": 1,
+        "complete": false,
+        "candidate_endpoint_delta": null,
+        "random871_endpoint_delta": null,
+        "contrast": null
+      },
+      {
+        "root": 45,
+        "stratum": 1,
+        "complete": true,
+        "candidate_endpoint_delta": 0.0,
+        "random871_endpoint_delta": 0.0,
+        "contrast": 0.0
+      },
+      {
+        "root": 57,
+        "stratum": 0,
+        "complete": true,
+        "candidate_endpoint_delta": 0.0,
+        "random871_endpoint_delta": 0.0,
+        "contrast": 0.0
+      },
+      {
+        "root": 60,
+        "stratum": 1,
+        "complete": true,
+        "candidate_endpoint_delta": 0.0,
+        "random871_endpoint_delta": 0.0,
+        "contrast": 0.0
+      },
+      {
+        "root": 64,
+        "stratum": 1,
+        "complete": true,
+        "candidate_endpoint_delta": 0.0,
+        "random871_endpoint_delta": 0.0,
+        "contrast": 0.0
+      },
+      {
+        "root": 65,
+        "stratum": 1,
+        "complete": true,
+        "candidate_endpoint_delta": 0.0,
+        "random871_endpoint_delta": 0.0,
+        "contrast": 0.0
+      },
+      {
+        "root": 68,
+        "stratum": 0,
+        "complete": false,
+        "candidate_endpoint_delta": null,
+        "random871_endpoint_delta": null,
+        "contrast": null
+      },
+      {
+        "root": 98,
+        "stratum": 0,
+        "complete": true,
+        "candidate_endpoint_delta": 0.0,
+        "random871_endpoint_delta": 0.0,
+        "contrast": 0.0
+      },
+      {
+        "root": 113,
+        "stratum": 0,
+        "complete": false,
+        "candidate_endpoint_delta": null,
+        "random871_endpoint_delta": null,
+        "contrast": null
+      },
+      {
+        "root": 114,
+        "stratum": 1,
+        "complete": true,
+        "candidate_endpoint_delta": 0.0,
+        "random871_endpoint_delta": 0.0,
+        "contrast": 0.0
+      },
+      {
+        "root": 144,
+        "stratum": 1,
+        "complete": true,
+        "candidate_endpoint_delta": 0.0,
+        "random871_endpoint_delta": 0.0,
+        "contrast": 0.0
+      },
+      {
+        "root": 160,
+        "stratum": 0,
+        "complete": false,
+        "candidate_endpoint_delta": null,
+        "random871_endpoint_delta": null,
+        "contrast": null
+      },
+      {
+        "root": 162,
+        "stratum": 1,
+        "complete": true,
+        "candidate_endpoint_delta": 0.0,
+        "random871_endpoint_delta": 0.0,
+        "contrast": 0.0
+      },
+      {
+        "root": 165,
+        "stratum": 0,
+        "complete": true,
+        "candidate_endpoint_delta": 0.0,
+        "random871_endpoint_delta": 0.0,
+        "contrast": 0.0
+      },
+      {
+        "root": 169,
+        "stratum": 0,
+        "complete": false,
+        "candidate_endpoint_delta": null,
+        "random871_endpoint_delta": null,
+        "contrast": null
+      },
+      {
+        "root": 179,
+        "stratum": 0,
+        "complete": false,
+        "candidate_endpoint_delta": null,
+        "random871_endpoint_delta": null,
+        "contrast": null
+      },
+      {
+        "root": 197,
+        "stratum": 1,
+        "complete": true,
+        "candidate_endpoint_delta": 0.0,
+        "random871_endpoint_delta": 0.0,
+        "contrast": 0.0
+      },
+      {
+        "root": 203,
+        "stratum": 0,
+        "complete": true,
+        "candidate_endpoint_delta": 0.0,
+        "random871_endpoint_delta": 0.0,
+        "contrast": 0.0
+      },
+      {
+        "root": 206,
+        "stratum": 1,
+        "complete": false,
+        "candidate_endpoint_delta": null,
+        "random871_endpoint_delta": null,
+        "contrast": null
+      },
+      {
+        "root": 213,
+        "stratum": 1,
+        "complete": true,
+        "candidate_endpoint_delta": 0.0,
+        "random871_endpoint_delta": 0.0,
+        "contrast": 0.0
+      },
+      {
+        "root": 226,
+        "stratum": 0,
+        "complete": false,
+        "candidate_endpoint_delta": null,
+        "random871_endpoint_delta": null,
+        "contrast": null
+      },
+      {
+        "root": 244,
+        "stratum": 1,
+        "complete": false,
+        "candidate_endpoint_delta": null,
+        "random871_endpoint_delta": null,
+        "contrast": null
+      },
+      {
+        "root": 254,
+        "stratum": 0,
+        "complete": true,
+        "candidate_endpoint_delta": 0.0,
+        "random871_endpoint_delta": 0.0,
+        "contrast": 0.0
+      }
+    ]
+  },
+  "toy_grid": {
+    "n_images": 200,
+    "labels": [
+      "圆形",
+      "方形",
+      "难判"
+    ],
+    "ratings_A_by_B": [
+      [
+        62,
+        21,
+        4
+      ],
+      [
+        14,
+        80,
+        7
+      ],
+      [
+        4,
+        3,
+        5
+      ]
+    ],
+    "agreement": 0.735,
+    "kappa": 0.5255997135696383,
+    "shared_decidable_n": 177,
+    "shared_decidable_and_agree_n": 142,
+    "model_agreement_descriptive": {
+      "predicted_labels": {
+        "on_common_decidable_n": 177,
+        "matches_A": 133,
+        "matches_B": 140,
+        "on_unanimous_decidable_n": 142,
+        "matches_unanimous": 119
+      },
+      "knn_labels": {
+        "on_common_decidable_n": 177,
+        "matches_A": 128,
+        "matches_B": 141,
+        "on_unanimous_decidable_n": 142,
+        "matches_unanimous": 117
+      }
+    },
+    "rating_sha256": {
+      "toy_AI_A.csv": "f6d95734a5b5ac538498bdad2fdedf3314fe34b27beca9cf827f668e66d63d3a",
+      "toy_AI_B.csv": "2caff5fcd232795bb42fc53290af0240f06ff9e82e4366cedc130959fc6d1c33"
+    }
+  },
+  "interpretation": "Binary category flips and signed deltas are not equivalent. Complete-case bootstrap conditions on the retained roots; a degenerate interval cannot establish equivalence. Full-root missingness bounds are not confidence intervals."
+}

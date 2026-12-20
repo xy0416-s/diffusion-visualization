@@ -1,0 +1,8 @@
+test_branch_pairs_and_chance (test_sampling.TestAudit.test_branch_pairs_and_chance) ... ok
+test_schedule_and_variance (test_sampling.TestAudit.test_schedule_and_variance) ... ok
+test_texture_axes_and_checkerboard (test_sampling.TestAudit.test_texture_axes_and_checkerboard) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.009s
+
+OK

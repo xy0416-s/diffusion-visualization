@@ -1,0 +1,302 @@
+{
+  "all_pass": true,
+  "changed_paths": [],
+  "checks": [
+    {
+      "command": [
+        "样例实验/.venv/bin/python",
+        "-m",
+        "unittest",
+        "-v",
+        "test_diffusion.py",
+        "test_projection.py"
+      ],
+      "coverage": "toy implementation and projection unit tests",
+      "elapsed_seconds": 34.121,
+      "kind": "unit_tests",
+      "log_sha256": "d8c07735f13e2c57e47c9f3290b0954c877190920fe257a336c62573bca0eae6",
+      "name": "toy_tests",
+      "returncode": 0,
+      "start_utc": "2026-12-08T16:12:55.809346+00:00",
+      "workdir": "样例实验"
+    },
+    {
+      "command": [
+        "样例实验/.venv/bin/python",
+        "tsne_projection.py",
+        "results",
+        "--verify"
+      ],
+      "coverage": "main archive; regenerate two coordinates and figures from stored activations",
+      "elapsed_seconds": 4.72,
+      "kind": "fingerprints+projection_rebuild",
+      "log_sha256": "6de59eb9fc2f764d3339c0c4d5e405549a271b3ea0eb8abf561e0fc15dc73db4",
+      "name": "toy_main_tsne",
+      "returncode": 0,
+      "start_utc": "2026-12-08T16:13:29.929132+00:00",
+      "workdir": "样例实验"
+    },
+    {
+      "command": [
+        "样例实验/.venv/bin/python",
+        "tsne_projection.py",
+        "pilot_run_3500",
+        "--verify"
+      ],
+      "coverage": "pilot archive; regenerate two coordinates and figures from stored activations",
+      "elapsed_seconds": 4.427,
+      "kind": "fingerprints+projection_rebuild",
+      "log_sha256": "032997af88913cbe06b331ff683d0696a9bf594dca71d5f39520e2974be923cf",
+      "name": "toy_pilot_tsne",
+      "returncode": 0,
+      "start_utc": "2026-12-08T16:13:34.649631+00:00",
+      "workdir": "样例实验"
+    },
+    {
+      "command": [
+        "样例实验/.venv/bin/python",
+        "盲评/make_packet.py",
+        "--verify"
+      ],
+      "coverage": "anonymous packet integrity, no human judgements",
+      "elapsed_seconds": 0.393,
+      "kind": "packet_rebuild",
+      "log_sha256": "a46b07b2b11d71f16574d708bf08ed5f0d406979b663175de7f912fc6c35278c",
+      "name": "toy_blind",
+      "returncode": 0,
+      "start_utc": "2026-12-08T16:13:39.077244+00:00",
+      "workdir": "样例实验"
+    },
+    {
+      "command": [
+        "CIFAR10实验/.venv/bin/python",
+        "-m",
+        "unittest",
+        "-v",
+        "test_controls"
+      ],
+      "coverage": "negative control code tests",
+      "elapsed_seconds": 1.767,
+      "kind": "unit_tests",
+      "log_sha256": "34e53073d62fc04d7113801869cb217fa59a36f597e30cfe5417941d4c141bd1",
+      "name": "cifar_controls_unit",
+      "returncode": 0,
+      "start_utc": "2026-12-08T16:13:39.471264+00:00",
+      "workdir": "CIFAR10实验/阴性对照"
+    },
+    {
+      "command": [
+        "CIFAR10实验/.venv/bin/python",
+        "probes.py",
+        "--verify"
+      ],
+      "coverage": "archived random-weights and permuted-label control predictions",
+      "elapsed_seconds": 2.023,
+      "kind": "saved_predictions_statistics",
+      "log_sha256": "d1e5874b3738918776c3d6db73976a519b26591c41aa4f65c6e13147cd0f99d5",
+      "name": "cifar_controls",
+      "returncode": 0,
+      "start_utc": "2026-12-08T16:13:41.238174+00:00",
+      "workdir": "CIFAR10实验/阴性对照"
+    },
+    {
+      "command": [
+        "CIFAR10实验/.venv/bin/python",
+        "channel_control.py",
+        "--verify"
+      ],
+      "coverage": "matched-channel control, 36 conditions",
+      "elapsed_seconds": 1.881,
+      "kind": "saved_predictions_statistics",
+      "log_sha256": "efe0320d33bf139e1475a46c3631d68fc5c3122b36fbf493aa5686b9be5c6c6c",
+      "name": "cifar_channel",
+      "returncode": 0,
+      "start_utc": "2026-12-08T16:13:43.261780+00:00",
+      "workdir": "CIFAR10实验/信道对照"
+    },
+    {
+      "command": [
+        "CIFAR10实验/.venv/bin/python",
+        "核对补充结果.py"
+      ],
+      "coverage": "AE/VAE encoder and probe inference; archived DDPM noise-seed predictions, per-class counts",
+      "elapsed_seconds": 10.353,
+      "kind": "model_rescore+saved_predictions_statistics",
+      "log_sha256": "62f57f45e360bc8defb77f95142d53c0fbefc14c178a5e365609a6c1e1d94023",
+      "name": "cifar_extra",
+      "returncode": 0,
+      "start_utc": "2026-12-08T16:13:45.143711+00:00",
+      "workdir": "CIFAR10实验"
+    },
+    {
+      "command": [
+        "CIFAR10实验/.venv/bin/python",
+        "-m",
+        "unittest",
+        "-v",
+        "test_sampling"
+      ],
+      "coverage": "B sampling components",
+      "elapsed_seconds": 2.92,
+      "kind": "unit_tests",
+      "log_sha256": "ff859cb133ea0db220de3ba5c8f8fde2d4a60f3d4adf45b7ba27ce64b0f06876",
+      "name": "branch_tests",
+      "returncode": 0,
+      "start_utc": "2026-12-08T16:13:55.497148+00:00",
+      "workdir": "CIFAR10实验/采样器复核/分叉与采样"
+    },
+    {
+      "command": [
+        "CIFAR10实验/.venv/bin/python",
+        "report.py",
+        "--verify"
+      ],
+      "coverage": "new 1024 and old 768 branch endpoints, matched sampler outputs, root-level bootstrap",
+      "elapsed_seconds": 24.144,
+      "kind": "fingerprints+evaluator_rescore+cluster_statistics",
+      "log_sha256": "ac66533678975fc564fe8bd76cf7c5e091d3024393054de6092701ddd3d76366",
+      "name": "branch_scores",
+      "returncode": 0,
+      "start_utc": "2026-12-08T16:13:58.418063+00:00",
+      "workdir": "CIFAR10实验/采样器复核/分叉与采样"
+    },
+    {
+      "command": [
+        "CIFAR10实验/.venv/bin/python",
+        "-m",
+        "unittest",
+        "-v",
+        "test_intervention"
+      ],
+      "coverage": "C paired edits and statistics",
+      "elapsed_seconds": 3.013,
+      "kind": "unit_tests",
+      "log_sha256": "79b96f0434ed33d6b1fe7ada166811ed2307129de202ba3ca6a64ca14e589e84",
+      "name": "intervention_tests",
+      "returncode": 0,
+      "start_utc": "2026-12-08T16:14:22.561811+00:00",
+      "workdir": "CIFAR10实验/采样器复核/生成干预"
+    },
+    {
+      "command": [
+        "CIFAR10实验/.venv/bin/python",
+        "analyze.py",
+        "--verify"
+      ],
+      "coverage": "early window, all archived dose/direction endpoint images",
+      "elapsed_seconds": 11.117,
+      "kind": "fingerprints+evaluator_rescore+cluster_statistics",
+      "log_sha256": "9310babf9e2ba99e1158518bedb1c208187767adf600b4ea82bdfe05d6f0bb55",
+      "name": "intervention_scores",
+      "returncode": 0,
+      "start_utc": "2026-12-08T16:14:25.574993+00:00",
+      "workdir": "CIFAR10实验/采样器复核/生成干预"
+    },
+    {
+      "command": [
+        "CIFAR10实验/.venv/bin/python",
+        "compare_windows.py",
+        "--verify"
+      ],
+      "coverage": "paired early versus late windows on fixed roots, late endpoint rescoring",
+      "elapsed_seconds": 5.635,
+      "kind": "evaluator_rescore+cluster_statistics",
+      "log_sha256": "d7c0fc6103259d5018178af084e5dd4c6dd34ba8933d178a83f1a1d302d85bac",
+      "name": "intervention_windows",
+      "returncode": 0,
+      "start_utc": "2026-12-08T16:14:36.691806+00:00",
+      "workdir": "CIFAR10实验/采样器复核/生成干预"
+    },
+    {
+      "command": [
+        "CIFAR10实验/.venv/bin/python",
+        "-m",
+        "unittest",
+        "-v",
+        "test_conditional"
+      ],
+      "coverage": "neutral endpoint selection",
+      "elapsed_seconds": 3.113,
+      "kind": "unit_tests",
+      "log_sha256": "0135fbff3023f9e684c61d9b3e21ab207ce177c5b41696e0ee372f47cca3e038",
+      "name": "enrichment_tests",
+      "returncode": 0,
+      "start_utc": "2026-12-08T16:14:42.327218+00:00",
+      "workdir": "CIFAR10实验/采样器复核/目标富集"
+    },
+    {
+      "command": [
+        "CIFAR10实验/.venv/bin/python",
+        "conditional.py",
+        "--verify"
+      ],
+      "coverage": "256 neutral and 512 edited endpoint images; selection and paired strata, no new DDPM sampling",
+      "elapsed_seconds": 6.367,
+      "kind": "fingerprints+evaluator_rescore+cluster_statistics",
+      "log_sha256": "645af825e8880b4c3631420d0afe50c6648b1be77e6064c424f5828b03bf8423",
+      "name": "enrichment_scores",
+      "returncode": 0,
+      "start_utc": "2026-12-08T16:14:45.442170+00:00",
+      "workdir": "CIFAR10实验/采样器复核/目标富集"
+    },
+    {
+      "command": [
+        "CIFAR10实验/.venv/bin/python",
+        "verify_main_tables.py"
+      ],
+      "coverage": "44 probes and 16 embeddings, in-memory comparison of paired and neighbor tables",
+      "elapsed_seconds": 2.295,
+      "kind": "saved_predictions_statistics",
+      "log_redaction": "Removed the local workspace prefix from 3 warning paths before distribution.",
+      "log_sha256": "9e6a4eb2886f9b82cd104d8daaab7d0295e64fa0ea5af576b2030acc22fcbacb",
+      "name": "cifar_main",
+      "original_log_sha256": "be75578e33751400e6b7aa364164e38ff0414f3a27312532ee43ed8c5e4444d9",
+      "returncode": 0,
+      "start_utc": "2026-12-08T16:14:09.319672+00:00",
+      "workdir": "CIFAR10实验/方法学补试/核验记录"
+    },
+    {
+      "command": [
+        "CIFAR10实验/.venv/bin/python",
+        "replay.py"
+      ],
+      "coverage": "32 original roots and 32 branch paths at t=200, same MPS precision",
+      "elapsed_seconds": 19.199,
+      "kind": "ddpm_model_reexecution",
+      "log_sha256": "ff041b045fed42c38ccf539f1bdfedd88dde7addc44f7a7726c8cb9c1bee83d0",
+      "name": "branch_replay",
+      "returncode": 0,
+      "start_utc": "2026-12-08T16:13:13.559507+00:00",
+      "workdir": "CIFAR10实验/采样器复核/分叉与采样"
+    },
+    {
+      "command": [
+        "CIFAR10实验/.venv/bin/python",
+        "verify_replay.py"
+      ],
+      "coverage": "32 roots, four early-window conditions, 128 endpoint images, same MPS precision",
+      "elapsed_seconds": 18.948,
+      "kind": "ddpm_model_reexecution",
+      "log_sha256": "cfa7b5124b2fb70c3a2f88facacb4419639f37374b7551bc881cadb3286adc59",
+      "name": "intervention_replay",
+      "returncode": 0,
+      "start_utc": "2026-12-08T16:13:32.758186+00:00",
+      "workdir": "CIFAR10实验/采样器复核/生成干预"
+    }
+  ],
+  "excluded_directories": [
+    ".matplotlib",
+    ".venv",
+    "__pycache__",
+    "方法学补试",
+    "跨检查点复核"
+  ],
+  "execution_notes": [
+    "Toy t-SNE rebuilds the projection from archived activations. No toy DDPM retraining.",
+    "DDPM replay covers only the recorded root/endpoint subset on the original Apple MPS backend; no full B/C regeneration.",
+    "Old enrichment rescoring uses original trajectories. Returned intervals condition on the selected roots and fixed directions."
+  ],
+  "regular_files_after": 548,
+  "regular_files_before": 548,
+  "scope": "All nonhidden regular files under CIFAR10实验 and 样例实验 except the excluded directories. Code, inputs, original reports and artifacts included."
+}

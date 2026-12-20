@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="648pt" height="403.2pt" viewBox="0 0 648 403.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T01:13:59.881531</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 403.2 
+L 648 403.2 
+L 648 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 103.68 278.208 
+L 589.68 278.208 
+L 589.68 133.056 
+L 103.68 133.056 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <!-- $\mathdefault{800}$ -->
+      <g style="fill: #435b67" transform="translate(130.071977 291.948)">
+       <text>
+        <tspan x="0" y="-0.703125" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">8</tspan>
+        <tspan x="4.986038" y="-0.703125" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">0</tspan>
+        <tspan x="9.972076" y="-0.703125" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">0</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <!-- $\mathdefault{480}$ -->
+      <g style="fill: #435b67" transform="translate(310.909186 291.948)">
+       <text>
+        <tspan x="0" y="-0.703125" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">4</tspan>
+        <tspan x="4.986038" y="-0.703125" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">8</tspan>
+        <tspan x="9.972076" y="-0.703125" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">0</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <!-- $\mathdefault{200}$ -->
+      <g style="fill: #435b67" transform="translate(469.141744 291.948)">
+       <text>
+        <tspan x="0" y="-0.703125" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">2</tspan>
+        <tspan x="4.986038" y="-0.703125" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">0</tspan>
+        <tspan x="9.972076" y="-0.703125" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">0</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <!-- $\mathdefault{60}$ -->
+      <g style="fill: #435b67" transform="translate(550.778023 291.948)">
+       <text>
+        <tspan x="0" y="-0.6875" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">6</tspan>
+        <tspan x="4.986038" y="-0.6875" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">0</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="text_5">
+     <text style="font-size: 10px; font-family: 'Heiti SC', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #182a38" x="346.68" y="310.808" transform="rotate(-0 346.68 310.808)">分叉时间步 t（从去噪早期到晚期）</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_5">
+      <path d="M 103.68 263.6928 
+L 589.68 263.6928 
+" clip-path="url(#pfb620b30f6)" style="fill: none; stroke: #d8e1e4; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <!-- $\mathdefault{0}$ -->
+      <g style="fill: #435b67" transform="translate(92.64 267.5628)">
+       <text>
+        <tspan x="0" y="-0.703125" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">0</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_7">
+      <path d="M 103.68 234.6624 
+L 589.68 234.6624 
+" clip-path="url(#pfb620b30f6)" style="fill: none; stroke: #d8e1e4; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_7">
+      <!-- $\mathdefault{20}$ -->
+      <g style="fill: #435b67" transform="translate(87.69 238.5324)">
+       <text>
+        <tspan x="0" y="-0.703125" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">2</tspan>
+        <tspan x="4.986038" y="-0.703125" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">0</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_9">
+      <path d="M 103.68 205.632 
+L 589.68 205.632 
+" clip-path="url(#pfb620b30f6)" style="fill: none; stroke: #d8e1e4; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_8">
+      <!-- $\mathdefault{40}$ -->
+      <g style="fill: #435b67" transform="translate(87.69 209.502)">
+       <text>
+        <tspan x="0" y="-0.703125" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">4</tspan>
+        <tspan x="4.986038" y="-0.703125" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">0</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_11">
+      <path d="M 103.68 176.6016 
+L 589.68 176.6016 
+" clip-path="url(#pfb620b30f6)" style="fill: none; stroke: #d8e1e4; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_9">
+      <!-- $\mathdefault{60}$ -->
+      <g style="fill: #435b67" transform="translate(87.69 180.4716)">
+       <text>
+        <tspan x="0" y="-0.6875" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">6</tspan>
+        <tspan x="4.986038" y="-0.6875" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">0</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_13">
+      <path d="M 103.68 147.5712 
+L 589.68 147.5712 
+" clip-path="url(#pfb620b30f6)" style="fill: none; stroke: #d8e1e4; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14"/>
+     <g id="text_10">
+      <!-- $\mathdefault{80}$ -->
+      <g style="fill: #435b67" transform="translate(87.69 151.4412)">
+       <text>
+        <tspan x="0" y="-0.703125" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">8</tspan>
+        <tspan x="4.986038" y="-0.703125" style="font-size: 9px; font-family: 'Heiti SC'; fill: #435b67">0</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 10px; font-family: 'Heiti SC', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #182a38" transform="translate(67.84 255.632) rotate(-90)">超出机会水平的同类率</text>
+     <text style="font-size: 10px; font-family: 'Heiti SC', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; fill: #182a38" transform="translate(78.14 235.632) rotate(-90)">（个百分点）</text>
+    </g>
+   </g>
+   <g id="line2d_15">
+    <path d="M 103.68 263.6928 
+L 589.68 263.6928 
+" clip-path="url(#pfb620b30f6)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #435b67"/>
+   </g>
+   <g id="LineCollection_1">
+    <path d="M 137.586977 266.06164 
+L 137.586977 258.165833 
+" clip-path="url(#pfb620b30f6)" style="fill: none; stroke: #007283; stroke-width: 2"/>
+   </g>
+   <g id="line2d_16">
+    <defs>
+     <path id="m9ce87d6c90" d="M 4 0 
+L -4 -0 
+" style="stroke: #007283"/>
+    </defs>
+    <g clip-path="url(#pfb620b30f6)">
+     <use xlink:href="#m9ce87d6c90" x="137.586977" y="266.06164" style="fill: #007283; stroke: #007283"/>
+    </g>
+   </g>
+   <g id="line2d_17">
+    <g clip-path="url(#pfb620b30f6)">
+     <use xlink:href="#m9ce87d6c90" x="137.586977" y="258.165833" style="fill: #007283; stroke: #007283"/>
+    </g>
+   </g>
+   <g id="LineCollection_2">
+    <path d="M 318.424186 253.636326 
+L 318.424186 234.613045 
+" clip-path="url(#pfb620b30f6)" style="fill: none; stroke: #007283; stroke-width: 2"/>
+   </g>
+   <g id="line2d_18">
+    <g clip-path="url(#pfb620b30f6)">
+     <use xlink:href="#m9ce87d6c90" x="318.424186" y="253.636326" style="fill: #007283; stroke: #007283"/>
+    </g>
+   </g>
+   <g id="line2d_19">
+    <g clip-path="url(#pfb620b30f6)">
+     <use xlink:href="#m9ce87d6c90" x="318.424186" y="234.613045" style="fill: #007283; stroke: #007283"/>
+    </g>
+   </g>
+   <g id="LineCollection_3">
+    <path d="M 476.656744 205.340157 
+L 476.656744 179.867209 
+" clip-path="url(#pfb620b30f6)" style="fill: none; stroke: #007283; stroke-width: 2"/>
+   </g>
+   <g id="line2d_20">
+    <g clip-path="url(#pfb620b30f6)">
+     <use xlink:href="#m9ce87d6c90" x="476.656744" y="205.340157" style="fill: #007283; stroke: #007283"/>
+    </g>
+   </g>
+   <g id="line2d_21">
+    <g clip-path="url(#pfb620b30f6)">
+     <use xlink:href="#m9ce87d6c90" x="476.656744" y="179.867209" style="fill: #007283; stroke: #007283"/>
+    </g>
+   </g>
+   <g id="LineCollection_4">
+    <path d="M 555.773023 170.871626 
+L 555.773023 150.841225 
+" clip-path="url(#pfb620b30f6)" style="fill: none; stroke: #007283; stroke-width: 2"/>
+   </g>
+   <g id="line2d_22">
+    <g clip-path="url(#pfb620b30f6)">
+     <use xlink:href="#m9ce87d6c90" x="555.773023" y="170.871626" style="fill: #007283; stroke: #007283"/>
+    </g>
+   </g>
+   <g id="line2d_23">
+    <g clip-path="url(#pfb620b30f6)">
+     <use xlink:href="#m9ce87d6c90" x="555.773023" y="150.841225" style="fill: #007283; stroke: #007283"/>
+    </g>
+   </g>
+   <g id="line2d_24">
+    <defs>
+     <path id="m162eabfd8a" d="M 0 3.5 
+C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 
+C 3.131218 1.81853 3.5 0.928211 3.5 0 
+C 3.5 -0.928211 3.131218 -1.81853 2.474874 -2.474874 
+C 1.81853 -3.131218 0.928211 -3.5 0 -3.5 
+C -0.928211 -3.5 -1.81853 -3.131218 -2.474874 -2.474874 
+C -3.131218 -1.81853 -3.5 -0.928211 -3.5 0 
+C -3.5 0.928211 -3.131218 1.81853 -2.474874 2.474874 
+C -1.81853 3.131218 -0.928211 3.5 0 3.5 
+z
+" style="stroke: #007283"/>
+    </defs>
+    <g clip-path="url(#pfb620b30f6)">
+     <use xlink:href="#m162eabfd8a" x="137.586977" y="262.2663" style="fill: #007283; stroke: #007283"/>
+    </g>
+   </g>
+   <g id="line2d_25">
+    <g clip-path="url(#pfb620b30f6)">
+     <use xlink:href="#m162eabfd8a" x="318.424186" y="244.5498" style="fill: #007283; stroke: #007283"/>
+    </g>
+   </g>
+   <g id="line2d_26">
+    <g clip-path="url(#pfb620b30f6)">
+     <use xlink:href="#m162eabfd8a" x="476.656744" y="192.3993" style="fill: #007283; stroke: #007283"/>
+    </g>
+   </g>
+   <g id="line2d_27">
+    <g clip-path="url(#pfb620b30f6)">
+     <use xlink:href="#m162eabfd8a" x="555.773023" y="160.5258" style="fill: #007283; stroke: #007283"/>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 103.68 278.208 
+L 589.68 278.208 
+" style="fill: none; stroke: #d8e1e4; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB W6'; text-anchor: middle; fill: #182a38" x="137.586977" y="252.165833" transform="rotate(-0 137.586977 252.165833)">0.98</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB W6'; text-anchor: middle; fill: #182a38" x="318.424186" y="228.613045" transform="rotate(-0 318.424186 228.613045)">13.19</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB W6'; text-anchor: middle; fill: #182a38" x="476.656744" y="173.867209" transform="rotate(-0 476.656744 173.867209)">49.12</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB W6'; text-anchor: middle; fill: #182a38" x="555.773023" y="144.841225" transform="rotate(-0 555.773023 144.841225)">71.08</text>
+   </g>
+  </g>
+  <g id="line2d_28">
+   <path d="M 45.36 112.4928 
+L 615.6 112.4928 
+" style="fill: none; stroke: #d8e1e4; stroke-width: 0.75; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_29">
+   <path d="M 45.36 339.8976 
+L 615.6 339.8976 
+" style="fill: none; stroke: #d8e1e4; stroke-width: 0.75; stroke-linecap: square"/>
+  </g>
+  <g id="text_16">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'Hiragino Sans GB W6'; text-anchor: start; fill: #007283" x="45.36" y="25.8048" transform="rotate(-0 45.36 25.8048)">03   /   CIFAR-10     反向分叉</text>
+  </g>
+  <g id="text_17">
+   <text style="font-weight: 700; font-size: 21px; font-family: 'Hiragino Sans GB W6'; text-anchor: start; fill: #182a38" x="45.36" y="66.9312" transform="rotate(-0 45.36 66.9312)">分叉越晚，同一轨迹的分支越常被判为同类</text>
+  </g>
+  <g id="text_18">
+   <text style="font-size: 11px; font-family: 'Heiti SC', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #435b67" x="45.36" y="95.9616" transform="rotate(-0 45.36 95.9616)">50 步 fixed_small 采样  ·  64 条轨迹，每条分为 4 支  ·  ResNet-56 判定类别</text>
+  </g>
+  <g id="text_19">
+   <text style="font-size: 9.3px; font-family: 'Heiti SC', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #435b67" x="45.36" y="364.0896" transform="rotate(-0 45.36 364.0896)">每个点均扣除该时刻不同轨迹间的同类率。竖线为按原始轨迹重采样的 95% 区间。</text>
+  </g>
+  <g id="text_20">
+   <text style="font-size: 9.3px; font-family: 'Heiti SC', 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #435b67" x="45.36" y="383.8464" transform="rotate(-0 45.36 383.8464)">t=60 相对 t=800 的配对差为 +70.09 个百分点（95% 区间 62.07 至 77.51）。仅观察了这四个时刻。</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pfb620b30f6">
+   <rect x="103.68" y="133.056" width="486" height="145.152"/>
+  </clipPath>
+ </defs>
+</svg>

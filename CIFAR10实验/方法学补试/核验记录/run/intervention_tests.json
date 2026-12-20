@@ -1,0 +1,17 @@
+{
+  "command": [
+    "CIFAR10实验/.venv/bin/python",
+    "-m",
+    "unittest",
+    "-v",
+    "test_intervention"
+  ],
+  "coverage": "C paired edits and statistics",
+  "elapsed_seconds": 3.013,
+  "kind": "unit_tests",
+  "log_sha256": "79b96f0434ed33d6b1fe7ada166811ed2307129de202ba3ca6a64ca14e589e84",
+  "name": "intervention_tests",
+  "returncode": 0,
+  "start_utc": "2026-12-08T16:14:22.561811+00:00",
+  "workdir": "CIFAR10实验/采样器复核/生成干预"
+}

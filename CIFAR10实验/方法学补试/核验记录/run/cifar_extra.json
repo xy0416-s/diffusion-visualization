@@ -1,0 +1,14 @@
+{
+  "command": [
+    "CIFAR10实验/.venv/bin/python",
+    "核对补充结果.py"
+  ],
+  "coverage": "AE/VAE encoder and probe inference; archived DDPM noise-seed predictions, per-class counts",
+  "elapsed_seconds": 10.353,
+  "kind": "model_rescore+saved_predictions_statistics",
+  "log_sha256": "62f57f45e360bc8defb77f95142d53c0fbefc14c178a5e365609a6c1e1d94023",
+  "name": "cifar_extra",
+  "returncode": 0,
+  "start_utc": "2026-12-08T16:13:45.143711+00:00",
+  "workdir": "CIFAR10实验"
+}

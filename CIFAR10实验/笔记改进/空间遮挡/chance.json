@@ -1,0 +1,34 @@
+{
+  "maximum": {
+    "observed": 49,
+    "expected": 25.0,
+    "rate_null": 0.0625,
+    "n_images": 400,
+    "n_tiles": 16,
+    "null_upper": 6.491635847547324e-06,
+    "null_two_tail": 1.2983271695094648e-05
+  },
+  "above_row_mean": {
+    "observed": 208,
+    "expected": 186.875,
+    "rate_null": 0.4671875,
+    "n_images": 400,
+    "n_tiles": 16,
+    "null_upper": 0.01749561781961937,
+    "null_two_tail": 0.03499123563923874
+  },
+  "images_with_tied_maximum": 0,
+  "images_with_tied_response_peak": 0,
+  "neutral": 0,
+  "positive": 208,
+  "negative": 192,
+  "sign_test_p50": 0.45329621654200974,
+  "mean": 0.16558781266212463,
+  "median": 0.035389289259910583,
+  "q025_q25_q75_q975": [
+    -2.262150180339813,
+    -0.48831138014793396,
+    0.6966530382633209,
+    3.49645856618881
+  ]
+}

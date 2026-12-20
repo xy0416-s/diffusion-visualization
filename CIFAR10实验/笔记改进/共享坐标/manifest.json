@@ -1,0 +1,35 @@
+{
+  "source_sha256": {
+    "ids": "c4d54dda23eaa5d9e61be023b3a027823d6696390de2cdd05a741dc77ad9d569",
+    "labels": "a7fb47c6738096da86edb43560eefe1dfff3d06e09dda3e319c7e44bbc18aaca",
+    "up_0": "496c5c238aa42c3f2dec1f8a8fc04bebc1ae892e8162b271efb2fbcfbad96ec3",
+    "up_100": "f419eb68891d7f78a096b0a3b1443bd1cc5949b9c045da663e73ed8d27ba606c",
+    "up_300": "985d4c6fc1aba69931484cbecb04155684357aa5d1750158544ae6d899cd6453",
+    "up_600": "4456a781bc9fe49c2f0fb602b18b19b3782e4167191173554f8b2278c0c22271",
+    "up_900": "b7a7256f41d5492aa59f2a73bba93f4a1a61c467c0703c9231577f769ad27eb0"
+  },
+  "coordinate_array_sha256": {
+    "pc64": "ca2a5f6ec7bd453cd8ebbe8cceb4214f6c236e13f3456b360526107a5d725c0f",
+    "umap_xy": "8a4a2719d5dc16be43f3d56e5d8524959269612b1766b3594e3a6460d356b25d",
+    "basis": "8901a6ed7861b469d49c69accb0298cf4321d1755f9e3203e7c32c800ddd3e57",
+    "mean": "9017558a457e448118af89caa35e1985a797786ca3b6b2ca43c9cc528d75f06f",
+    "variance_ratio": "c53fd2e7b81ceb70fc079bdddb7e893200fb132d56680391d7d951be1f34e3c3"
+  },
+  "train_shape": [
+    20000,
+    1024
+  ],
+  "seed": 42,
+  "n_neighbors": 15,
+  "variance_retained_pc2": 0.2417363960096266,
+  "variance_retained_pc64": 0.824612624284287,
+  "versions": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "umap-learn": "0.6.0",
+    "numba": "0.68.1",
+    "matplotlib": "3.11.2",
+    "pynndescent": "0.8.0"
+  }
+}

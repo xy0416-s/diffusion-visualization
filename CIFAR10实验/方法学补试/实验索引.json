@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-09",
+  "path_base": "index file directory",
+  "command_base": "individual experiment directory",
+  "experiments": [
+    {"id":"A_CIFAR_checkpoint","dir":"CIFAR第二检查点","result":"metrics.json","observations":"per_image.csv","verification":"verification.json","commands":["../../.venv/bin/python -B compare.py --verify","../../.venv/bin/python -B compare.py --replay"],"full_replay":"matching Apple MPS fp16"},
+    {"id":"A_B_clustered_sensitivity","dir":"配对统计","result":["readout.csv","branching.csv","branch_contrast.csv"],"inputs":"inputs.json","commands":["../../.venv/bin/python -B paired.py --verify"]},
+    {"id":"C_independent_roots","dir":"干预独立重复","protocol":"protocol.json","result":"metrics.json","observations":"per_root.csv","verification":"verification.json","commands":["../../.venv/bin/python -B analyze.py --verify","../../.venv/bin/python -B replay.py --require-mps"]},
+    {"id":"C_unrelated_attribute_brightness","dir":"无关属性方向","protocol":"protocol.json","direction_validation":"direction_meta.json","result":"metrics.json","observations":"per_root.csv","verification":"verification.json","figure":"同轨迹干预示例.png","commands":["../../.venv/bin/python -B direction.py --verify","../../.venv/bin/python -B run_control.py --verify","../../.venv/bin/python -B analyze.py --verify","../../.venv/bin/python -B examples.py --verify"],"model_replay":["../../.venv/bin/python -B direction.py --replay --require-mps","../../.venv/bin/python -B run_control.py --replay"]},
+    {"id":"D_full_train_nearest_neighbors","dir":"近邻记忆诊断","protocol":"protocol.json","result":"metrics.json","observations":["nearest_per_image.csv","branch_pairs.csv","state_indices.csv"],"figure":"生成图与最近训练图.png","commands":["../../.venv/bin/python -B nearest.py --verify","../../.venv/bin/python -B plot_neighbours.py --verify"]},
+    {"id":"toy_independent_training_seeds","dir":"../../样例实验/跨检查点复核","protocol":"protocol.json","result":["readout_accuracy.csv","edit_contrasts.csv"],"verification":"manifest.json","commands":["../.venv/bin/python -B replicate.py --verify"]},
+    {"id":"C_human_evaluation","dir":"人工盲评","public_instructions":"README.md","requires_private_files":["仅汇总者/protocol.json","仅汇总者/packet_manifest.json","仅汇总者/key.csv"],"packets":["评阅A.zip","评阅B.zip"],"human_submissions":0,"human_estimate":null,"commands":["../../.venv/bin/python -B blind.py --verify","../../.venv/bin/python -B score_ratings.py"]},
+    {"id":"original_workflow_checks","dir":"核验记录","verification":"run/run.json"}
+  ]
+}

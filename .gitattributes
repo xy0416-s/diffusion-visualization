@@ -1,0 +1,15 @@
+# Archive checks compare bytes, including line endings.
+* text=auto eol=lf
+*.csv -text whitespace=cr-at-eol
+*.npz binary
+*.npy binary
+*.png binary
+*.pdf binary
+*.docx binary
+*.pptx binary
+*.zip binary
+
+# Keep exported figures, bundled presentations and historical logs intact.
+*.svg -text -diff linguist-generated=true
+/report/*.html -text -diff linguist-generated=true
+*.log -text -whitespace

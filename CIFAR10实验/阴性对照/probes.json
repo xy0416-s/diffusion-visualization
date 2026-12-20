@@ -1,0 +1,38 @@
+{
+  "sha256": {
+    "evaluate.py": "cb233cb799d3e0daf6fd205a2b29d5b4b78630f0f47c0e75e47364b5c233c405",
+    "features.py": "4eaea8a41061a9cc6f4bae3a41f86d66d2dd002bb2a4ff43a4b3131815364acc",
+    "results/predictions.npz": "b8c9e7a9e7e72922a17c7ba7041f2053a05e64a56a6665be33dff962c213caaa",
+    "results/features64.npz": "b937c0584986a0e8f3c01185ab148e47d6622bfbe4e95c5084fd46fbe4ed8ac2",
+    "阴性对照/random_features.json": "aa3f8a9fd8dd847a5c7fb98cdc4a8cc08d64c07a6aa8be3a8b91c9b073959ece",
+    "阴性对照/probes.py": "e706d863137795cbfad531fd850a0b1185ae9c52a9f81bad34f1f7c8238f570a",
+    "阴性对照/predictions.npz": "5e1533d5eb86249c02df7e2609297e12895bcb936be4929991fe8e644afd60ef",
+    "阴性对照/metrics.csv": "f259ac7f54747b52fcd91d77b4b8ecfaab24f4e31a50fa29142adc84f2499c76",
+    "阴性对照/paired_intervals.csv": "c1a298e7ca21e5c27c67163e1fdbbcaa00f84c412b7c9db8d009e9ec147f1f0c"
+  },
+  "train_n": 4000,
+  "validation_n": 1000,
+  "test_n": 2000,
+  "bootstrap_seed": 42,
+  "bootstrap_repetitions": 3000,
+  "initialization_and_PCA_seed": 42,
+  "shuffle_seeds": [
+    801,
+    802,
+    803,
+    804,
+    805
+  ],
+  "best_epoch_names": [
+    "pretrained_up_100",
+    "pixels_100",
+    "random_701",
+    "random_702",
+    "random_703",
+    "shuffle_801",
+    "shuffle_802",
+    "shuffle_803",
+    "shuffle_804",
+    "shuffle_805"
+  ]
+}

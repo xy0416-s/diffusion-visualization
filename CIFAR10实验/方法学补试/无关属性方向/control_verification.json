@@ -1,0 +1,58 @@
+{
+  "source_hashes": {
+    "control_first.json": "8eba7b9c5bdead412d7e2c75b9a291f8c94b2be1bf6f6c7cdcbb5320ef234fb5",
+    "control_first.npz": "df1ba8452fe28ee518e5556a4d0aadc7e0bb145be691dbdfd2314dc1f4f49d8a",
+    "control_original.json": "7b6a8f9ce363fa2ba63eddb4ea854fb7f3b8e29c4d23f02ad2ca45a308290882",
+    "control_original.npz": "5cbd67e671694beff1b466b8eb6e2c4c3fb729a7c2028695ae9d3a42afd46f4f",
+    "control_repeat.json": "9c48d99c2f42997cd16e6ce3d9c376b98131ad4f7d4c6c95024f3a2550395a89",
+    "control_repeat.npz": "74bbcb0b7f0c6f6a341f62bedde7f3805918f1ba79bf696ce2711a5470407a4e",
+    "direction.npz": "57b3bbc48abdd2b60874790951dce730f143db883e012b27b26018e37359998a",
+    "protocol.json": "008a789cb3fb4aa691b9df5040e928b330ee984ffe06d9891cfd25e48803bcfe",
+    "run_control.py": "008899d509cacecd9fd02683fab4089acee97d23092b3ce766be9991ba333e20",
+    "test_control_generation.py": "21864340734c6973120c7251bf5355a40d454d7edb2f11fb4b6613ecab07cba9"
+  },
+  "generation": {
+    "command": "../../.venv/bin/python -B run_control.py --run",
+    "device": "mps",
+    "dtype": "torch.float16",
+    "edited_endpoints": 740,
+    "zero_compared_to_archived_neutral": 242,
+    "per_step_rng_matches_reference": true
+  },
+  "checks": [
+    {
+      "command": "../../.venv/bin/python -B -m unittest -q test_control_generation",
+      "tests": 3,
+      "exit_code": 0
+    },
+    {
+      "command": "../../.venv/bin/python -B run_control.py --verify",
+      "cohorts": [
+        "original",
+        "first",
+        "repeat"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": "../../.venv/bin/python -B run_control.py --replay",
+      "cohorts": [
+        "original",
+        "first",
+        "repeat"
+      ],
+      "selected": "first 32 in archived order in each cohort",
+      "conditions": [
+        0,
+        -1,
+        1
+      ],
+      "new_start_from_original_noise": true,
+      "states_t480_array_equal": 96,
+      "endpoints_array_equal": 288,
+      "device": "mps",
+      "dtype": "torch.float16",
+      "exit_code": 0
+    }
+  ]
+}

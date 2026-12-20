@@ -1,0 +1,15 @@
+{
+  "command": [
+    "CIFAR10实验/.venv/bin/python",
+    "analyze.py",
+    "--verify"
+  ],
+  "coverage": "early window, all archived dose/direction endpoint images",
+  "elapsed_seconds": 11.117,
+  "kind": "fingerprints+evaluator_rescore+cluster_statistics",
+  "log_sha256": "9310babf9e2ba99e1158518bedb1c208187767adf600b4ea82bdfe05d6f0bb55",
+  "name": "intervention_scores",
+  "returncode": 0,
+  "start_utc": "2026-12-08T16:14:25.574993+00:00",
+  "workdir": "CIFAR10实验/采样器复核/生成干预"
+}

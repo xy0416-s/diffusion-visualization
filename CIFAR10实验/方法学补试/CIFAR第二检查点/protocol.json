@@ -1,0 +1,16 @@
+{
+  "version":1,
+  "scope":"Frozen category readout at one noise level. Two separately published DDPMs with differing architectures and training protocols. This is a model comparison; there is no claim of equal training quality, general control or isolated weight-seed effects.",
+  "reference":"google/ddpm-cifar10-32, frozen project weights and archived t=100 up-block-1/PCA64/pixel features",
+  "second":"pcuenq/ddpm-ema-cifar",
+  "revision":"c2b35fced49c017d83a8dda54ba1c19d3f288821",
+  "source":"https://huggingface.co/pcuenq/ddpm-ema-cifar/tree/c2b35fced49c017d83a8dda54ba1c19d3f288821",
+  "weight_sha256":"7f3a2fc555071b0dcd09aba915f9d2bfc4b328a4c355aeecf0cca1fc04aaa3fe",
+  "reference_weight_sha256":"1558dbe3fb093b0857d473e376b711eeda1b186c557be5e85b3a56300cd49f0f",
+  "sampling":"reuse exactly the archived noisy pixel input and ordered 4000/1000/2000 split from the primary t=100 run; require matching scheduler alpha_bar (linear beta table 1000 steps) and validate split",
+  "feature":"native upsampling block whose output is 16x16; block 3 of 6 in the new U-Net and block 1 of 4 in the reference. Pool to 2x2, then fit PCA64 and StandardScaler on 4000 training images only",
+  "probe":"original project linear C=0.1 and MLP early selection by validation loss. Primary endpoint is MLP up-minus-pixels accuracy on 2000 held-out images. Also report linear probes and new minus reference.",
+  "t":100,"seed":42,"bs":32,"boot":5000,"boot_seed":63029,
+  "uncertainty":"resample whole test images within each of the 10 equally represented classes, retain both models and both inputs together. Checkpoints, probes and noise realization fixed.",
+  "limits":"Only this layer, timestep, head and split. No claim that the second model attained a given FID or used a documented exact training split. Its public model card supplies dataset name and hyperparameters only. No B or C claims."
+}

@@ -1,0 +1,21 @@
+{
+  "t": 100,
+  "n": 400,
+  "seed_noise": 43,
+  "weights_sha256": "1558dbe3fb093b0857d473e376b711eeda1b186c557be5e85b3a56300cd49f0f",
+  "device": "mps",
+  "dtype": "torch.float16",
+  "raw_activation_shape": [
+    256,
+    16,
+    16
+  ],
+  "max_decomposition_error": 6.90939721614825e-06,
+  "cached_prediction_agreement": 1.0,
+  "baseline_accuracy": 0.7875,
+  "train_mean_rgb": [
+    -0.01874174177646637,
+    -0.036554742604494095,
+    -0.10589401423931122
+  ]
+}

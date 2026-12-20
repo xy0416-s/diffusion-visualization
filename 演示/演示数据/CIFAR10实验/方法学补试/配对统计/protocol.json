@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "scope": "Sensitivity reanalysis of archived predictions from a single frozen CIFAR-10 DDPM. No new model predictions or human labels. All statistics in probability units.",
+  "a": {
+    "unit": "official held-out test image; retain paired up/pixel predictions at all three fixed noise seeds",
+    "images":2000, "seeds":[43,44,45], "classes":10, "class_size":200,
+    "metric":"up minus pixels accuracy, averaged over fixed seeds at t=100. Resample 200 distinct-image positions with replacement in each class, keeping the balanced target population. Additional naive pooled observation bootstrap is a diagnostic of pseudoreplication only.",
+    "reps":10000, "seed":268441
+  },
+  "b":{
+    "unit":"one of 64 distinct roots, all four fork times, four branches per time and all evaluators retained",
+    "times":[800,480,200,60], "branches":4,"roots":64, "methods":["legacy_cnn","hog_svm","resnet56"], "primary":"resnet56",
+    "setting":"50-step DDPM fixed_small",
+    "metric":"Mean within-root pair agreement minus mean agreement for a branch from each of two different original roots. Main contrast t60 minus t800.",
+    "bootstrap":"Pair root draws across all times. For original-root multiplicity w_i, cross-root ordered pairs have weights w_i*w_j, excluding i=j (including copies of the same original root).",
+    "reps":10000, "seed":268442,
+    "permutation":"Under exchangeability and no common-root label dependence, independently permute the root indices of each branch column except the first. Apply the same permutation across times and evaluators. Margins per branch column/time/evaluator are fixed. One-sided p for within-root agreement, with +1 correction. Report Holm across the four ResNet time-specific tests only; other evaluators descriptive.",
+    "permutation_reps":9999, "permutation_seed":268443
+  },
+  "interval":"percentile 95% under fixed images' class proportions (A) or sampled complete roots (B); no checkpoint or noise-seed-population variability",
+  "verify":"../../.venv/bin/python paired.py --verify",
+  "tests":"python -m unittest -q test_paired"
+}

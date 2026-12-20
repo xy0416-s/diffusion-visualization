@@ -1,0 +1,56 @@
+{
+  "enriched_primary": {
+    "roots": 64,
+    "mean_paired_contrast": 0.048517226649482735,
+    "ci95": [
+      -0.06358026438826593,
+      0.1835994292347856
+    ],
+    "mean_candidate": 0.028372414839685778,
+    "mean_random": [
+      -0.05680941728506139,
+      0.0058584172044172655,
+      -0.009483435348746738
+    ],
+    "baseline_plane": 16,
+    "baseline_ship": 12,
+    "median_target_probability_sum": 0.0016870677936822176,
+    "positive_roots": 35,
+    "changed_top1": 15,
+    "plane_to_ship": 2,
+    "ship_to_plane": 0,
+    "descriptive_stratum_mean_plane_ship_order": [
+      0.021730953588264157,
+      0.0753034997107013
+    ],
+    "replicated_positive_interval": false
+  },
+  "unselected_secondary": {
+    "roots": 64,
+    "mean_paired_contrast": 0.01552224547569703,
+    "ci95": [
+      -0.03877890237222891,
+      0.06702734734122671
+    ],
+    "mean_candidate": 0.01722923290780143,
+    "mean_random": [
+      0.007144306498555131,
+      -0.004707300713351459,
+      0.002683956511109531
+    ],
+    "baseline_plane": 3,
+    "baseline_ship": 3,
+    "median_target_probability_sum": 3.217320772819221e-05,
+    "positive_roots": 31,
+    "changed_top1": 10,
+    "plane_to_ship": 0,
+    "ship_to_plane": 0
+  },
+  "pool_size": 256,
+  "distinct_edited_roots": 114,
+  "overlap_between_cohorts": 14,
+  "generated_edited_endpoints": 912,
+  "bootstrap_unit": "root",
+  "pool_baseline_plane": 17,
+  "pool_baseline_ship": 12
+}

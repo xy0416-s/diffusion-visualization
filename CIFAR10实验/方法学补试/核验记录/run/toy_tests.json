@@ -1,0 +1,18 @@
+{
+  "command": [
+    "样例实验/.venv/bin/python",
+    "-m",
+    "unittest",
+    "-v",
+    "test_diffusion.py",
+    "test_projection.py"
+  ],
+  "coverage": "toy implementation and projection unit tests",
+  "elapsed_seconds": 34.121,
+  "kind": "unit_tests",
+  "log_sha256": "d8c07735f13e2c57e47c9f3290b0954c877190920fe257a336c62573bca0eae6",
+  "name": "toy_tests",
+  "returncode": 0,
+  "start_utc": "2026-12-08T16:12:55.809346+00:00",
+  "workdir": "样例实验"
+}

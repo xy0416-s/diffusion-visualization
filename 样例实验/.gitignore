@@ -1,0 +1,5 @@
+.venv/
+.matplotlib/
+__pycache__/
+dataset.npz
+00_dataset.png

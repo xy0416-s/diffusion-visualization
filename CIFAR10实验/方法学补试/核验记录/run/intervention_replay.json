@@ -1,0 +1,14 @@
+{
+  "command": [
+    "CIFAR10实验/.venv/bin/python",
+    "verify_replay.py"
+  ],
+  "coverage": "32 roots, four early-window conditions, 128 endpoint images, same MPS precision",
+  "elapsed_seconds": 18.948,
+  "kind": "ddpm_model_reexecution",
+  "log_sha256": "cfa7b5124b2fb70c3a2f88facacb4419639f37374b7551bc881cadb3286adc59",
+  "name": "intervention_replay",
+  "returncode": 0,
+  "start_utc": "2026-12-08T16:13:32.758186+00:00",
+  "workdir": "CIFAR10实验/采样器复核/生成干预"
+}

@@ -1,0 +1,21 @@
+{
+  "config": {
+    "side": 12,
+    "width": 256,
+    "diffusion_steps": 64,
+    "train_steps": 20000,
+    "seed": 42,
+    "train_images": 1600,
+    "validation_images": 400,
+    "test_images": 400,
+    "origins": 120,
+    "branches": 4,
+    "edit_samples": 100
+  },
+  "elapsed_seconds_this_command": 54.30624383396935,
+  "training_validation_noise_mse": 0.12663763761520386,
+  "source_sha256": {
+    "diffusion.py": "67deecb6a0654fd504c7cfb6589a3c5903ef77d663aac2c67641aeac4ad35392",
+    "run_demo.py": "ce9e47c0b8517a35c15d7fe4e6e8a1091b4723faba4f8e44b4527858890e2128"
+  }
+}

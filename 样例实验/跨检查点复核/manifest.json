@@ -1,0 +1,29 @@
+{
+  "sha256": {
+    "protocol.json": "de00cfcfdb36f351bde9a91cef91798e838490278af7caf81d3d9ee9ce518c91",
+    "raw.npz": "b91743b396e26391fe9abe4fb71e6b75511c57d1d65fa2ba7d6c24430ef0caa3",
+    "readout_per_image.csv": "c8442a18a3fd2b4982915e1ae101f8172f7790c4f2ebd832c84952502902d52e",
+    "readout_accuracy.csv": "870df2dcd6f2067edda41bd8cb3fb1beff600d4844899489b81fdd40f9270d2d",
+    "readout_paired.csv": "ba9aa7ec609bdb77bf49c0a2f1f1ab7e8cdc86e73bad8b521da3fe4fab55616d",
+    "edit_per_root.csv": "220399b7de6dd6ad3312364b7dffd6ed5b849af4704c2972c41da4e5128728e1",
+    "edit_contrasts.csv": "cdcfc5c5b20bbdcb027155c7119a3baac245ad9fd21a039b3ff1569927a3360c",
+    "edit_paired.csv": "eaa6715177e4619dbdd2a11fe8ccfb3506b4b0c048b445b64410ae9e7f7e69f9",
+    "checkpoints.csv": "7ef328bd401544f4051bfd80280bd12810812a9ddb9cb1f834559adb26961831",
+    "probe_selection.csv": "1c3e3ac31f441aaee7b61a03292fceb0a2aabb2732d965d1f9403bce000bd4c8"
+  },
+  "code_sha256": {
+    "train.py": "aefec09889fc507b1d112a0bab262f5811d9f3d53261978f73f4de0a5de1d233",
+    "replicate.py": "3746e257081bdc77b7047d8a9022ccdd66cd959f6403cb66c7875d0a33539059"
+  },
+  "python": "3.12.14",
+  "numpy": "2.5.4",
+  "torch": "2.14.1",
+  "sklearn": "1.9.1",
+  "commands": [
+    "../.venv/bin/python -B train.py --seed 107",
+    "../.venv/bin/python -B train.py --seed 271",
+    "../.venv/bin/python -B replicate.py",
+    "../.venv/bin/python -B replicate.py --verify"
+  ],
+  "denominator": "conditional bootstrap; 400 shared-geometry clusters or 200 common generation roots; 3 trained weights summarized separately"
+}

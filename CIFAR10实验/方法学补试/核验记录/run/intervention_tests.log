@@ -1,0 +1,8 @@
+test_paired_contrast_and_transitions (test_intervention.TestIntervention.test_paired_contrast_and_transitions) ... ok
+test_preserved_vector_norm (test_intervention.TestIntervention.test_preserved_vector_norm) ... ok
+test_window_and_scale (test_intervention.TestIntervention.test_window_and_scale) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.046s
+
+OK

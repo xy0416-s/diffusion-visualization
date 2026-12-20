@@ -1,0 +1,33 @@
+{
+  "commands": [
+    {
+      "command": "../../.venv/bin/python -B compare.py --run",
+      "passed": true,
+      "device": "mps",
+      "n_input": 7000
+    },
+    {
+      "command": "../../.venv/bin/python -B compare.py --replay",
+      "passed": true,
+      "device": "mps",
+      "matching": "array_equal: all 7000 feature rows from fresh DDPM evaluation; both probe predictions, paired test CSV and metrics also rederived"
+    },
+    {
+      "command": "../../.venv/bin/python -B compare.py --verify",
+      "passed": true,
+      "device": "cpu",
+      "matching": "refit probes on saved features and verify test predictions, metrics and inputs; no DDPM pass"
+    }
+  ],
+  "sha256": {
+    "compare.py": "cb4bbc4b2c93032f034df7be7bf5b5bee80281e6e140d952909c5dc4daeff2d4",
+    "protocol.json": "9b71030d286e63934081cd908512f7386ab8ec8aac6f5341907c555427f9732e",
+    "features.npz": "eacdeff3629ebd8dfee49680fda86182763e05d8f8037533ccf6b686a876a553",
+    "runtime.json": "b12c70821307d7e2048572f3ce50a7cad0c129fe1706e7a12e7bcf4382580ebe",
+    "per_image.csv": "62a8ad06acec98a79ad0d3ade420ca1078c932ef3c485e2dedd89e48360da5b2",
+    "metrics.json": "0ce7cbbf3984fb3b8e8976466f839961a536d35413d252bae2c4565f9377a4dc",
+    "model/config.json": "fd14f04886940cb0e1208aa031c3b8db204d5c7a521d6a3ea7981a9c7084c538",
+    "model/scheduler_config.json": "2655c580ebc42ed9334dd8aa8358d5f0f0be72cc9b721db66cd17b076e8e65e6",
+    "model/second.bin": "7f3a2fc555071b0dcd09aba915f9d2bfc4b328a4c355aeecf0cca1fc04aaa3fe"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "command": [
+    "样例实验/.venv/bin/python",
+    "盲评/make_packet.py",
+    "--verify"
+  ],
+  "coverage": "anonymous packet integrity, no human judgements",
+  "elapsed_seconds": 0.393,
+  "kind": "packet_rebuild",
+  "log_sha256": "a46b07b2b11d71f16574d708bf08ed5f0d406979b663175de7f912fc6c35278c",
+  "name": "toy_blind",
+  "returncode": 0,
+  "start_utc": "2026-12-08T16:13:39.077244+00:00",
+  "workdir": "样例实验"
+}

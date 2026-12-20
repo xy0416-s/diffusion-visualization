@@ -1,0 +1,17 @@
+{
+  "command": [
+    "CIFAR10实验/.venv/bin/python",
+    "-m",
+    "unittest",
+    "-v",
+    "test_sampling"
+  ],
+  "coverage": "B sampling components",
+  "elapsed_seconds": 2.92,
+  "kind": "unit_tests",
+  "log_sha256": "ff859cb133ea0db220de3ba5c8f8fde2d4a60f3d4adf45b7ba27ce64b0f06876",
+  "name": "branch_tests",
+  "returncode": 0,
+  "start_utc": "2026-12-08T16:13:55.497148+00:00",
+  "workdir": "CIFAR10实验/采样器复核/分叉与采样"
+}

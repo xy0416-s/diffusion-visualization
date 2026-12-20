@@ -1,0 +1,17 @@
+{
+  "command": [
+    "CIFAR10实验/.venv/bin/python",
+    "-m",
+    "unittest",
+    "-v",
+    "test_controls"
+  ],
+  "coverage": "negative control code tests",
+  "elapsed_seconds": 1.767,
+  "kind": "unit_tests",
+  "log_sha256": "34e53073d62fc04d7113801869cb217fa59a36f597e30cfe5417941d4c141bd1",
+  "name": "cifar_controls_unit",
+  "returncode": 0,
+  "start_utc": "2026-12-08T16:13:39.471264+00:00",
+  "workdir": "CIFAR10实验/阴性对照"
+}

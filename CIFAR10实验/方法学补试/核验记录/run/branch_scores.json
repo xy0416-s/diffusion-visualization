@@ -1,0 +1,15 @@
+{
+  "command": [
+    "CIFAR10实验/.venv/bin/python",
+    "report.py",
+    "--verify"
+  ],
+  "coverage": "new 1024 and old 768 branch endpoints, matched sampler outputs, root-level bootstrap",
+  "elapsed_seconds": 24.144,
+  "kind": "fingerprints+evaluator_rescore+cluster_statistics",
+  "log_sha256": "ac66533678975fc564fe8bd76cf7c5e091d3024393054de6092701ddd3d76366",
+  "name": "branch_scores",
+  "returncode": 0,
+  "start_utc": "2026-12-08T16:13:58.418063+00:00",
+  "workdir": "CIFAR10实验/采样器复核/分叉与采样"
+}

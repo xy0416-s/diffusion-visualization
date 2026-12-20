@@ -1,0 +1,14 @@
+{
+  "command": [
+    "CIFAR10实验/.venv/bin/python",
+    "replay.py"
+  ],
+  "coverage": "32 original roots and 32 branch paths at t=200, same MPS precision",
+  "elapsed_seconds": 19.199,
+  "kind": "ddpm_model_reexecution",
+  "log_sha256": "ff041b045fed42c38ccf539f1bdfedd88dde7addc44f7a7726c8cb9c1bee83d0",
+  "name": "branch_replay",
+  "returncode": 0,
+  "start_utc": "2026-12-08T16:13:13.559507+00:00",
+  "workdir": "CIFAR10实验/采样器复核/分叉与采样"
+}

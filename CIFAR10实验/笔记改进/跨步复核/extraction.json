@@ -1,0 +1,15 @@
+{
+  "device": "mps",
+  "dtype": "torch.float16",
+  "torch": "2.14.1",
+  "t": 0,
+  "noise_seeds": [
+    43,
+    144,
+    145
+  ],
+  "batch_size": 32,
+  "holdout_selection_seed": 20261208,
+  "weights_sha256": "1558dbe3fb093b0857d473e376b711eeda1b186c557be5e85b3a56300cd49f0f",
+  "alpha_bar": 0.9998999834060669
+}

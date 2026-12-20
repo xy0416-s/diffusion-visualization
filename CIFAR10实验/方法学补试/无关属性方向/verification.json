@@ -1,0 +1,96 @@
+{
+  "scope": "Actual local experimental runs; no new human assessment.",
+  "total_zero_replays": 242,
+  "total_new_edited_endpoints": 740,
+  "independent_gpu_replays": {
+    "direction": "Second full forward pass on the 4000+1000 fixed pairs, all paired activation differences, vector and projections matched exactly.",
+    "direction_command": "../../.venv/bin/python -B direction.py --replay --require-mps",
+    "generation": "control_verification.json",
+    "n_t480_from_original_seeds": 96,
+    "n_zero_plus_minus_one_endpoints": 288
+  },
+  "read_only_checks": [
+    {
+      "args": [
+        "../../.venv/bin/python",
+        "-B",
+        "-m",
+        "unittest",
+        "-q",
+        "test_direction",
+        "test_control_generation",
+        "test_luma_analysis"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "----------------------------------------------------------------------\nRan 10 tests in 0.064s\n\nOK"
+    },
+    {
+      "args": [
+        "../../.venv/bin/python",
+        "-B",
+        "direction.py",
+        "--verify"
+      ],
+      "exit_code": 0,
+      "stdout": "Verified training-only fit, matched norm, stored per-pair deltas and 1000 held-out projections.",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "../../.venv/bin/python",
+        "-B",
+        "run_control.py",
+        "--verify"
+      ],
+      "exit_code": 0,
+      "stdout": "original: inputs, cohort, doses, origins, suffixes, shared trace, zero and archive verified\nfirst: inputs, cohort, doses, origins, suffixes, shared trace, zero and archive verified\nrepeat: inputs, cohort, doses, origins, suffixes, shared trace, zero and archive verified",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "../../.venv/bin/python",
+        "-B",
+        "analyze.py",
+        "--verify"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"primary_cohort\": \"repeat_enriched\",\n  \"primary_dose\": 1,\n  \"primary_target_category_minus_brightness\": {\n    \"mean\": -0.00833670467115799,\n    \"ci95\": [\n      -0.13764610113624542,\n      0.13234615343508518\n    ]\n  },\n  \"passed_positive_lower_bound\": false,\n  \"manipulation_check_brightness_minus_random_luma\": {\n    \"mean\": 0.0021940475593668404,\n    \"ci95\": [\n      0.0015201173750201565,\n      0.002924142480153258\n    ]\n  },\n  \"manipulated_luma_detectable\": true,\n  \"protocol_sha256\": \"008a789cb3fb4aa691b9df5040e928b330ee984ffe06d9891cfd25e48803bcfe\",\n  \"source_sha256\": {\n    \"original_reference\": \"22ac026422e29b0c597a327a3d9a58c442017a815fb6430f425e3b523e4887ba\",\n    \"original_control\": \"5cbd67e671694beff1b466b8eb6e2c4c3fb729a7c2028695ae9d3a42afd46f4f\",\n    \"first_reference\": \"781f1bbf759181e576333d70cb24153ddcb8f38c8df9b01ab7b1d350bdda638d\",\n    \"first_control\": \"df1ba8452fe28ee518e5556a4d0aadc7e0bb145be691dbdfd2314dc1f4f49d8a\",\n    \"repeat_reference\": \"3e5667ecdefdc223d37108f636f2d06e9ab25a98e098d29a6d52b5d68f9fc60e\",\n    \"repeat_control\": \"74bbcb0b7f0c6f6a341f62bedde7f3805918f1ba79bf696ce2711a5470407a4e\"\n  },\n  \"scorer_sha256\": \"187c023aee0c9cf3093a682d9447a538cbaf5489f7ae78a7df4edf2246ce380b\"\n}",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "../../.venv/bin/python",
+        "-B",
+        "examples.py",
+        "--verify"
+      ],
+      "exit_code": 0,
+      "stdout": "Verified all 20 tiles against paired final images.",
+      "stderr": ""
+    }
+  ],
+  "sha256": {
+    "analyze.py": "d5f8f4321c340153948817469d824cde7e3db8e5ac81d92a98b9b06acca9fb97",
+    "control_first.json": "8eba7b9c5bdead412d7e2c75b9a291f8c94b2be1bf6f6c7cdcbb5320ef234fb5",
+    "control_first.npz": "df1ba8452fe28ee518e5556a4d0aadc7e0bb145be691dbdfd2314dc1f4f49d8a",
+    "control_original.json": "7b6a8f9ce363fa2ba63eddb4ea854fb7f3b8e29c4d23f02ad2ca45a308290882",
+    "control_original.npz": "5cbd67e671694beff1b466b8eb6e2c4c3fb729a7c2028695ae9d3a42afd46f4f",
+    "control_repeat.json": "9c48d99c2f42997cd16e6ce3d9c376b98131ad4f7d4c6c95024f3a2550395a89",
+    "control_repeat.npz": "74bbcb0b7f0c6f6a341f62bedde7f3805918f1ba79bf696ce2711a5470407a4e",
+    "control_verification.json": "278c6604ead6db1eb4ee4c8dcadec4e4bc281ce21d067c37e0faff95376c54ae",
+    "direction.npz": "57b3bbc48abdd2b60874790951dce730f143db883e012b27b26018e37359998a",
+    "direction.py": "2b1e342eb3c8f97ff4cf772f168e0830e614d1be22f62bd3e9e76af2ffd01062",
+    "direction_meta.json": "1a35671fed1e4f72e39668601d270dbbaa89fdd23e5b8f44d00779c777d14b9a",
+    "examples.py": "933f528dcc1b70b83e4152323f576e934655dd8a7b6c5b0b7f1653b4c0de6d03",
+    "metrics.json": "91237b9a9a99f07d34a2585ffea43e5152e7ba4739eff5a88b4b147c67c94d12",
+    "per_root.csv": "1dc8f81b6e59b9292d0cbea897e6d9d4331ed43cdac073998b309da7b164ebb3",
+    "protocol.json": "008a789cb3fb4aa691b9df5040e928b330ee984ffe06d9891cfd25e48803bcfe",
+    "run_control.py": "008899d509cacecd9fd02683fab4089acee97d23092b3ce766be9991ba333e20",
+    "scores.npz": "175797c5eedc6b709ce8b80ce09217cc571bdb774a97dfcbf3dc7d7fbae26f31",
+    "test_control_generation.py": "21864340734c6973120c7251bf5355a40d454d7edb2f11fb4b6613ecab07cba9",
+    "test_direction.py": "0664157c70626650cd7390d221e1caa23424175bc218a1d1de4a0587419b6114",
+    "test_luma_analysis.py": "4effb55b7c92d0122d2cd3384edca36911f6026a64f3f72df4c4106616092408",
+    "同轨迹干预示例.png": "2a6f1a11d6017570770660a54076edb2b3ab44521f0a1a1ab27c0a8d8d6ba6ca"
+  }
+}

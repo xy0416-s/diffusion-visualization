@@ -1,0 +1,76 @@
+{
+  "pool": {
+    "n": 256,
+    "plane": 24,
+    "ship": 14,
+    "median_plane": 2.4665008822921664e-05,
+    "median_ship": 1.3352967471291777e-05,
+    "median_two_class_mass": 4.655444354284555e-05
+  },
+  "selected": {
+    "n": 64,
+    "plane": 20,
+    "ship": 14,
+    "median_plane": 0.0005733156576752663,
+    "median_ship": 9.408852201886475e-05,
+    "median_two_class_mass": 0.9489192962646484
+  },
+  "by_screen_group": [
+    {
+      "n": 32,
+      "plane": 15,
+      "ship": 1,
+      "median_plane": 0.19124218821525574,
+      "median_ship": 4.289820935809985e-05,
+      "median_two_class_mass": 0.5852819085121155
+    },
+    {
+      "n": 32,
+      "plane": 5,
+      "ship": 13,
+      "median_plane": 0.00010952995216939598,
+      "median_ship": 0.10416635125875473,
+      "median_two_class_mass": 0.9876319169998169
+    }
+  ],
+  "candidate": 0.17638047978882976,
+  "random": [
+    -0.046108909992759406,
+    -0.01914146323566923,
+    0.00200532569428602
+  ],
+  "contrast": 0.19746216230021066,
+  "ci95": [
+    0.04903137679670756,
+    0.34428169449617185
+  ],
+  "stratum_effects_descriptive": [
+    -0.013595147526102913,
+    0.4085194721265242
+  ],
+  "random_transfers_minus_to_plus": [
+    {
+      "plane_to_ship": 0,
+      "ship_to_plane": 3
+    },
+    {
+      "plane_to_ship": 1,
+      "ship_to_plane": 0
+    },
+    {
+      "plane_to_ship": 0,
+      "ship_to_plane": 0
+    }
+  ],
+  "exploratory_svm_decision_contrast": 0.5212803946539988,
+  "exploratory_svm_decision_ci95": [
+    0.15480644276876104,
+    0.8826809940989945
+  ],
+  "positive": 38,
+  "any_top1_change": 16,
+  "plane_to_ship": 4,
+  "ship_to_plane": 0,
+  "ship_net": 7,
+  "plane_net": -4
+}

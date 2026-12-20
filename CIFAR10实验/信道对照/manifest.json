@@ -1,0 +1,40 @@
+{
+  "sources": {
+    "results/split.npz": "d1bdc08e86b4e24a68eeed50395be9078271d3c95cd851afa91c108130ce211b",
+    "results/features64.npz": "b937c0584986a0e8f3c01185ab148e47d6622bfbe4e95c5084fd46fbe4ed8ac2",
+    "results/channel.csv": "fe2726d777f0b00fd349b7cb07fac6858d9eac6893b8b20592116ac10aafb8be",
+    "evaluate.py": "cb233cb799d3e0daf6fd205a2b29d5b4b78630f0f47c0e75e47364b5c233c405",
+    "features.py": "4eaea8a41061a9cc6f4bae3a41f86d66d2dd002bb2a4ff43a4b3131815364acc",
+    "信道对照/channel_control.py": "c67ba136117edea68b75b4ee68ebcf7d007778e18958c52dc8a052de219c60a3"
+  },
+  "models": [
+    "AE",
+    "VAE",
+    "mid_100"
+  ],
+  "snrs_db": [
+    0,
+    5,
+    10,
+    20
+  ],
+  "bits": [
+    4,
+    6,
+    8
+  ],
+  "test_noise_seeds": [
+    142,
+    143,
+    144,
+    145,
+    146
+  ],
+  "train_noise_seed": 30142,
+  "val_noise_seed": 40142,
+  "bootstrap_seed": 50142,
+  "bootstrap_reps": 2000,
+  "fit_seed": 42,
+  "numpy": "2.5.4",
+  "torch": "2.14.1"
+}

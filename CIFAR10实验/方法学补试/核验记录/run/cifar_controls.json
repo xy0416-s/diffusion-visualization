@@ -1,0 +1,15 @@
+{
+  "command": [
+    "CIFAR10实验/.venv/bin/python",
+    "probes.py",
+    "--verify"
+  ],
+  "coverage": "archived random-weights and permuted-label control predictions",
+  "elapsed_seconds": 2.023,
+  "kind": "saved_predictions_statistics",
+  "log_sha256": "d1e5874b3738918776c3d6db73976a519b26591c41aa4f65c6e13147cd0f99d5",
+  "name": "cifar_controls",
+  "returncode": 0,
+  "start_utc": "2026-12-08T16:13:41.238174+00:00",
+  "workdir": "CIFAR10实验/阴性对照"
+}

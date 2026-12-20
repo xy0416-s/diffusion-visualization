@@ -1,0 +1,8 @@
+{
+  "reason": "The first two AI ratings saw randomized contact sheets. Similar endpoints could be co-visible. The original C packet prescribes individual images. Preserve grid scores as separate sensitivity.",
+  "timing": "after seeing grid-only scores, before independent single-image ratings; this procedural check was added after the initial inspection",
+  "primary_for_AI_C": "Original single-image packets, one PNG per separate display, independent fresh contexts, no key accessible to raters by task. Keep both runs, no selection by outcome, no pooling across modes.",
+  "toy": "no rerating: contact sheets are allowed in the original toy protocol",
+  "human_count": 0,
+  "cifar_scoring": "unchanged from existing registered protocol, two fixed AI instances, machine-generated visual labels; conditional on 24 roots and one random direction"
+}

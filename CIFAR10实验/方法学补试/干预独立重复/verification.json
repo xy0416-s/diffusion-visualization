@@ -1,0 +1,42 @@
+{
+  "generation": "replicate.py --require-mps",
+  "passed": [
+    {
+      "type": "synthetic_unit_tests",
+      "command": "python -B -m unittest test_replication",
+      "n": 3
+    },
+    {
+      "type": "rescore_all_saved_images",
+      "command": "python -B analyze.py --verify",
+      "n_neutral": 256,
+      "n_edited": 912,
+      "rng_trace_checked": true
+    },
+    {
+      "type": "exact_unet_model_replay",
+      "command": "python -B replay.py --require-mps",
+      "root_ids_inclusive": [
+        0,
+        31
+      ],
+      "n_latents": 32,
+      "n_neutral": 32,
+      "n_edited": 96,
+      "comparison": "array_equal"
+    }
+  ],
+  "sha256": {
+    "analyze.py": "738cb8c4fb625f670022bb4c440a119059d95481befadbe637296c1e86bb7d2e",
+    "classifier_scores.npz": "3dfaec8d556a5a82fb42b1ea9b288de0b24e90f03abed491fdb96d4fe06034b3",
+    "metrics.json": "95d268dd2df8465d090000dbd58700f80071dccc195be6e4ee40a12f201456af",
+    "per_root.csv": "5fcad1cb3284070b241e0e1e3e45814d5eff44d681a407d78935eab9844329fd",
+    "protocol.json": "bb0fe8dee53388133c991bbe1d4aa3727d5ec29ba7a9adfb676a2e3b88706c13",
+    "replay.py": "ad1a8b9df229bb8611f237e692e1f7324c737e501cbd962d66cf6f3ccbe435d7",
+    "replicate.py": "41b720cb54728072d7b4c87ce1e3b8273907763feb20dc04d635a46374a5b5e6",
+    "run.json": "f1574373b576a7c7e187159eeb373e172316c855ad960aa6d78564110cd2a798",
+    "selection_lock.json": "afe248f1864c75e6927887babf3151f94f0061620617fb96a4e4563493bebda8",
+    "test_replication.py": "08ca1c1f1e1a74b713155acce27d1fb509513e4bc1afddea80fe080bb5eb5915",
+    "trajectories.npz": "3e5667ecdefdc223d37108f636f2d06e9ab25a98e098d29a6d52b5d68f9fc60e"
+  }
+}

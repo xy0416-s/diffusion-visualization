@@ -1,0 +1,12 @@
+{
+  "status": "locked_before_scoring",
+  "type": "AI visual inspection; two separate context-isolated instances of same model family, not independent human subjects",
+  "cifar": "two existing anonymous packets. Original analysis/abstention policy unchanged; compare with random direction 871 in 24 selected roots. No substitutions for undecidable labels.",
+  "toy": "same set of 200 blinded images for both raters; independently shuffled display with original opaque IDs; three-category raw agreement and kappa, class counts and abstention. Comparison to LR and kNN on common non-abstaining observations is descriptive, not ground truth.",
+  "human_submissions_in_this_run": 0,
+  "display": "unchanged decoded image pixels on numbered fixed-size sheets. No confidence labels prefilled, no access to keys or model scores.",
+  "raters": [
+    "AI-A",
+    "AI-B"
+  ]
+}

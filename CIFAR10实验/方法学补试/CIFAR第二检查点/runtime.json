@@ -1,0 +1,10 @@
+{
+  "device": "mps",
+  "dtype": "torch.float16",
+  "block": 3,
+  "hw": 16,
+  "raw_dim": 1024,
+  "alpha_bar": 0.8951413631439209,
+  "weights": "7f3a2fc555071b0dcd09aba915f9d2bfc4b328a4c355aeecf0cca1fc04aaa3fe",
+  "torch": "2.14.1"
+}

@@ -1,0 +1,17 @@
+{
+  "command": [
+    "CIFAR10实验/.venv/bin/python",
+    "-m",
+    "unittest",
+    "-v",
+    "test_conditional"
+  ],
+  "coverage": "neutral endpoint selection",
+  "elapsed_seconds": 3.113,
+  "kind": "unit_tests",
+  "log_sha256": "0135fbff3023f9e684c61d9b3e21ab207ce177c5b41696e0ee372f47cca3e038",
+  "name": "enrichment_tests",
+  "returncode": 0,
+  "start_utc": "2026-12-08T16:14:42.327218+00:00",
+  "workdir": "CIFAR10实验/采样器复核/目标富集"
+}

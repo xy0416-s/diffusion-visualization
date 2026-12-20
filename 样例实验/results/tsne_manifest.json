@@ -1,0 +1,76 @@
+{
+  "color_only": "test labels regenerated from the run configuration, in original row order",
+  "feature_shapes": {
+    "test_t0_h2": [
+      400,
+      256
+    ],
+    "test_t24_h2": [
+      400,
+      256
+    ],
+    "train_t0_h2": [
+      1600,
+      256
+    ],
+    "train_t24_h2": [
+      1600,
+      256
+    ]
+  },
+  "input_dtype": "float64",
+  "input_sha256": {
+    "features.npz": "496ef24a30b06f0567b4bb1c11168805b72bd51572e3eef168492ca3269259b6",
+    "generated_splits": "7367964743279b917bc2206f880481abdf8fcc03d4b38cc1e50e385237e5f1e8"
+  },
+  "output_sha256": {
+    "05_tsne.png": "a82d8f4c37477f5a915c5584deaf1bba5016694e68a1e85a46a5d1a0bf2045d0",
+    "05_tsne.svg": "768ecb314b5bcd4faa1083dd4296d3bca88c240f97f23e71febba1792d5f7115",
+    "tsne_t0.npy": "69c5061fd188d5e7ced584e0b04b3f59dd43184e9662bcf97aba5556d071ed33",
+    "tsne_t24.npy": "67407a10cf45553cca2284e9a2dfc158dbafd66e8dbcb601058a7fc2fae57433"
+  },
+  "pca": {
+    "n_components": 25,
+    "svd_solver": "full",
+    "whiten": false
+  },
+  "pca_fit": "per-time training features",
+  "runtime": {
+    "freetype": "2.14.3",
+    "machine": "arm64",
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.4",
+    "numpy_blas": "accelerate",
+    "os_release": "25.6.0",
+    "pillow": "12.3.0",
+    "python": "3.12.14",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "system": "Darwin",
+    "threadpoolctl": "3.7.0"
+  },
+  "scale": "StandardScaler fit on train, mean and variance scaling",
+  "schema_version": 2,
+  "script_sha256": "eaa37f9896f1df16877b7f265631fcbd1b9d5ad8dcea513476ed16d348172089",
+  "test_order": "rows of test_t{t}_h2 in features.npz",
+  "threadpoolctl_limit": 1,
+  "times": [
+    24,
+    0
+  ],
+  "tsne": {
+    "early_exaggeration": 12.0,
+    "init": "pca",
+    "learning_rate": "auto",
+    "max_iter": 750,
+    "method": "exact",
+    "metric": "euclidean",
+    "min_grad_norm": 1e-07,
+    "n_components": 2,
+    "n_iter_without_progress": 300,
+    "n_jobs": 1,
+    "perplexity": 30.0,
+    "random_state": 42
+  },
+  "tsne_fit": "held-out rows"
+}

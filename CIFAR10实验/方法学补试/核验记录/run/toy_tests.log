@@ -1,0 +1,21 @@
+Matplotlib is building the font cache; this may take a moment.
+test_checkpoint_source_compatibility (test_diffusion.DiffusionChecks.test_checkpoint_source_compatibility) ... ok
+test_clones_start_equal_but_have_independent_future_noise (test_diffusion.DiffusionChecks.test_clones_start_equal_but_have_independent_future_noise) ... ok
+test_forward_sample_matches_closed_form (test_diffusion.DiffusionChecks.test_forward_sample_matches_closed_form) ... ok
+test_oracle_noise_recovers_the_correct_posterior_mean (test_diffusion.DiffusionChecks.test_oracle_noise_recovers_the_correct_posterior_mean) ... ok
+test_paired_shapes_and_independent_splits (test_diffusion.DiffusionChecks.test_paired_shapes_and_independent_splits) ... ok
+test_rejected_checkpoint_reuse_preserves_existing_outputs (test_diffusion.DiffusionChecks.test_rejected_checkpoint_reuse_preserves_existing_outputs) ... ok
+test_same_seed_and_zero_intervention_replay_exactly (test_diffusion.DiffusionChecks.test_same_seed_and_zero_intervention_replay_exactly) ... ok
+test_shape_judges_resist_background_only_noise (test_diffusion.DiffusionChecks.test_shape_judges_resist_background_only_noise) ... ok
+test_metadata_drift_passes_but_parameter_drift_fails (test_projection.ArchiveChecks.test_metadata_drift_passes_but_parameter_drift_fails) ... ok
+test_rebuild_both_published_runs (test_projection.ArchiveChecks.test_rebuild_both_published_runs) ... Provenance differs in script_sha256. Inputs, settings and rebuilt outputs match.
+Provenance differs in script_sha256. Inputs, settings and rebuilt outputs match.
+ok
+test_refuses_swapped_feature_archive (test_projection.ArchiveChecks.test_refuses_swapped_feature_archive) ... ok
+test_refuses_tampered_coordinate_file (test_projection.ArchiveChecks.test_refuses_tampered_coordinate_file) ... ok
+test_reported_disagreement_counts_correspond_to_individual_images (test_projection.ArchiveChecks.test_reported_disagreement_counts_correspond_to_individual_images) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 16.866s
+
+OK

@@ -1,0 +1,12 @@
+{
+  "inputs": {
+    "噪声种子复核/predictions.npz": "9bc679dfda9fccbda2b3e4a5166ed647db795d8df7784fa515a845e5f513b247",
+    "噪声种子复核/summary.json": "c29a4eb4da7123ae9762f2230a3cc660b5e23f7baac21fb75c305925b8ed5313",
+    "results/split.npz": "d1bdc08e86b4e24a68eeed50395be9078271d3c95cd851afa91c108130ce211b",
+    "采样器复核/分叉与采样/scores.npz": "a8ec0b404b16af05218a5fd95dddc9b4c10ed98b8cbc73f0d9e587d69e330cc9",
+    "采样器复核/分叉与采样/branches.npz": "e7e990833d084d4f84faabd07d65bd3679ac20de3af042c2767b6f25b5da61d9",
+    "采样器复核/分叉与采样/branch_contrasts.csv": "780fff3ad2e97cba5b7e9a91419f58edbb496bc383c9817c037b6a5b600cfd42"
+  },
+  "protocol_sha256": "a12646f43b56f1b10c6140a41d9d55ff7339d1c7bb5062ed97b9f8eafef162c6",
+  "numeric_scope": "archived prediction reanalysis"
+}

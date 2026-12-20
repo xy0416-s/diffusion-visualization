@@ -1,0 +1,18 @@
+{
+  "stage": "small50",
+  "device": "mps",
+  "dtype": "torch.float16",
+  "weights_sha256": "1558dbe3fb093b0857d473e376b711eeda1b186c557be5e85b3a56300cd49f0f",
+  "torch": "2.14.1",
+  "diffusers": "0.43.0",
+  "numpy": "2.5.4",
+  "root_generator": "CPU per-root",
+  "sampling_source": "dc85bf4d686dcfd27f6a4b63078099d5d9d10a177666942ade728a9b88d45457",
+  "dependencies": {
+    "\u7b14\u8bb0\u6539\u8fdb/\u53cd\u5411\u5206\u53c9/generate.py": "b368f98171484262702ff793813710c9809eed9d26dba274783e5095689813db",
+    "data/config.json": "49579448cd5728fb83f14186de12464eee143d2f5dccb11b8e13744d712eae9d",
+    "data/scheduler_config.json": "da5d9d26605d2aab854e8f2f2b26d3a407618de17b948bdb7d3846fb0561c7d3",
+    "\u91c7\u6837\u5668\u590d\u6838/\u5206\u53c9\u4e0e\u91c7\u6837/\u56fa\u5b9a\u65b9\u6848.md": "d6063bbb0f968b4c055e058e0a0d74f7ce6b8ce5183738e2c96e3fe41aa2b4a3"
+  },
+  "result_sha256": "8fd3fe2e6c939866ac38d10ff34a8a0c1c4e02161246cf67749bddd89140e06d"
+}

@@ -1,0 +1,14 @@
+{
+  "weights": {
+    "cnn.pt": "5f2164f1325c23d1036b350a9f870fb7cf2953ff547b8c196b9ea2fc0d4ae3b3",
+    "hog_svm.joblib": "7581cebf0f149196ffaaafcc34d62ecc29ad68e3aeb7121ea044572fdcc01675",
+    "evaluator.py": "fd9aa7467d31a19710dc8c9231c0a0c12c61501fb279ea31d00131c08482e445",
+    "evaluator.json": "05e296720fae63928461720d56d22f9202b261d0369373b46872028a3aa1304a",
+    "real_test.npz": "cfffbefba7a05c1670e1a8fb0182251a6a4c5ee30afb05c89fac2f99303c74c9"
+  },
+  "outputs": "367d27229cdfec462f043ae21cbeb80545874538517d35ec75fc4462e5d28faf",
+  "bootstrap_unit": "root",
+  "bootstrap_seed": 42,
+  "bootstrap_n": 5000,
+  "score_script_sha256": "9e749f64dacced7448df24971682431a1ce120b75f49b8d85543ec839c02454a"
+}

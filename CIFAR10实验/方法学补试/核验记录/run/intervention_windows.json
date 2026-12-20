@@ -1,0 +1,15 @@
+{
+  "command": [
+    "CIFAR10实验/.venv/bin/python",
+    "compare_windows.py",
+    "--verify"
+  ],
+  "coverage": "paired early versus late windows on fixed roots, late endpoint rescoring",
+  "elapsed_seconds": 5.635,
+  "kind": "evaluator_rescore+cluster_statistics",
+  "log_sha256": "d7c0fc6103259d5018178af084e5dd4c6dd34ba8933d178a83f1a1d302d85bac",
+  "name": "intervention_windows",
+  "returncode": 0,
+  "start_utc": "2026-12-08T16:14:36.691806+00:00",
+  "workdir": "CIFAR10实验/采样器复核/生成干预"
+}

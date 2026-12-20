@@ -1,0 +1,104 @@
+[
+  {
+    "path": "样例实验/跨检查点复核/edit_per_root.csv",
+    "source_sha256": "220399b7de6dd6ad3312364b7dffd6ed5b849af4704c2972c41da4e5128728e1",
+    "demo_sha256": "220399b7de6dd6ad3312364b7dffd6ed5b849af4704c2972c41da4e5128728e1",
+    "retained_arrays": null
+  },
+  {
+    "path": "CIFAR10实验/方法学补试/CIFAR第二检查点/per_image.csv",
+    "source_sha256": "62a8ad06acec98a79ad0d3ade420ca1078c932ef3c485e2dedd89e48360da5b2",
+    "demo_sha256": "62a8ad06acec98a79ad0d3ade420ca1078c932ef3c485e2dedd89e48360da5b2",
+    "retained_arrays": null
+  },
+  {
+    "path": "CIFAR10实验/笔记改进/共享坐标/coordinates.npz",
+    "source_sha256": "8257c63b8f5506d049a859f4671e92f32523d7a4c95b7ff3446d36666653d33e",
+    "demo_sha256": "c6e52545952130373d644d014eb0f091886114085f0f779095e5d7efc3f7a76d",
+    "retained_arrays": [
+      "umap_xy",
+      "y",
+      "times"
+    ]
+  },
+  {
+    "path": "CIFAR10实验/笔记改进/共享坐标/geometry.csv",
+    "source_sha256": "4ad9a688dac511bad556c3700ed68037aad421cff4482b280e0cd79c7a8c543d",
+    "demo_sha256": "4ad9a688dac511bad556c3700ed68037aad421cff4482b280e0cd79c7a8c543d",
+    "retained_arrays": null
+  },
+  {
+    "path": "CIFAR10实验/采样器复核/分叉与采样/scores.npz",
+    "source_sha256": "a8ec0b404b16af05218a5fd95dddc9b4c10ed98b8cbc73f0d9e587d69e330cc9",
+    "demo_sha256": "d3c6e4b56bd73607bf0d2989c4bc0ca24ecd4919b74889505fd78fc4d500b47d",
+    "retained_arrays": [
+      "small50_branch_scores"
+    ]
+  },
+  {
+    "path": "CIFAR10实验/方法学补试/配对统计/protocol.json",
+    "source_sha256": "a12646f43b56f1b10c6140a41d9d55ff7339d1c7bb5062ed97b9f8eafef162c6",
+    "demo_sha256": "a12646f43b56f1b10c6140a41d9d55ff7339d1c7bb5062ed97b9f8eafef162c6",
+    "retained_arrays": null
+  },
+  {
+    "path": "CIFAR10实验/方法学补试/配对统计/branch_contrast.csv",
+    "source_sha256": "555e9fd557509542b57df58fb2de706da6e154d7ab6ad1cf1e8080b576422ec1",
+    "demo_sha256": "555e9fd557509542b57df58fb2de706da6e154d7ab6ad1cf1e8080b576422ec1",
+    "retained_arrays": null
+  },
+  {
+    "path": "CIFAR10实验/采样器复核/生成干预/per_root.csv",
+    "source_sha256": "550712e706b0437e98832956078f9fd2102549bb3bbb745c4835eb714c6f3b81",
+    "demo_sha256": "550712e706b0437e98832956078f9fd2102549bb3bbb745c4835eb714c6f3b81",
+    "retained_arrays": null
+  },
+  {
+    "path": "CIFAR10实验/采样器复核/目标富集/per_root.csv",
+    "source_sha256": "1d077b0ef03b133607d3e77ce009a2ea8f6b989326b31bf749a817ab4feb99bf",
+    "demo_sha256": "1d077b0ef03b133607d3e77ce009a2ea8f6b989326b31bf749a817ab4feb99bf",
+    "retained_arrays": null
+  },
+  {
+    "path": "CIFAR10实验/方法学补试/干预独立重复/per_root.csv",
+    "source_sha256": "5fcad1cb3284070b241e0e1e3e45814d5eff44d681a407d78935eab9844329fd",
+    "demo_sha256": "5fcad1cb3284070b241e0e1e3e45814d5eff44d681a407d78935eab9844329fd",
+    "retained_arrays": null
+  },
+  {
+    "path": "CIFAR10实验/方法学补试/干预独立重复/protocol.json",
+    "source_sha256": "bb0fe8dee53388133c991bbe1d4aa3727d5ec29ba7a9adfb676a2e3b88706c13",
+    "demo_sha256": "bb0fe8dee53388133c991bbe1d4aa3727d5ec29ba7a9adfb676a2e3b88706c13",
+    "retained_arrays": null
+  },
+  {
+    "path": "CIFAR10实验/方法学补试/无关属性方向/per_root.csv",
+    "source_sha256": "1dc8f81b6e59b9292d0cbea897e6d9d4331ed43cdac073998b309da7b164ebb3",
+    "demo_sha256": "1dc8f81b6e59b9292d0cbea897e6d9d4331ed43cdac073998b309da7b164ebb3",
+    "retained_arrays": null
+  },
+  {
+    "path": "CIFAR10实验/方法学补试/无关属性方向/protocol.json",
+    "source_sha256": "008a789cb3fb4aa691b9df5040e928b330ee984ffe06d9891cfd25e48803bcfe",
+    "demo_sha256": "008a789cb3fb4aa691b9df5040e928b330ee984ffe06d9891cfd25e48803bcfe",
+    "retained_arrays": null
+  },
+  {
+    "path": "CIFAR10实验/方法学补试/近邻记忆诊断/nearest_per_image.csv",
+    "source_sha256": "07b22f7decd0c671223db7fa2ac88739e8759bbbc083c4a73756628820b1b0ad",
+    "demo_sha256": "07b22f7decd0c671223db7fa2ac88739e8759bbbc083c4a73756628820b1b0ad",
+    "retained_arrays": null
+  },
+  {
+    "path": "CIFAR10实验/方法学补试/代理盲评复核/results.json",
+    "source_sha256": "84f418027ce7fef8e50edb108cff23dc14aef251fca8bd4cddcb803cbad1c788",
+    "demo_sha256": "84f418027ce7fef8e50edb108cff23dc14aef251fca8bd4cddcb803cbad1c788",
+    "retained_arrays": null
+  },
+  {
+    "path": "CIFAR10实验/data/scheduler_config.json",
+    "source_sha256": "da5d9d26605d2aab854e8f2f2b26d3a407618de17b948bdb7d3846fb0561c7d3",
+    "demo_sha256": "da5d9d26605d2aab854e8f2f2b26d3a407618de17b948bdb7d3846fb0561c7d3",
+    "retained_arrays": null
+  }
+]

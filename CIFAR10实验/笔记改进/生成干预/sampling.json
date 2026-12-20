@@ -1,0 +1,62 @@
+{
+  "checkpoint_sha256": "1558dbe3fb093b0857d473e376b711eeda1b186c557be5e85b3a56300cd49f0f",
+  "roots_sha256": "fa0de863e8fdbb59754176239537af419b80b4b3cb4d8f4c621d7cfdf7e1be71",
+  "output_sha256": "367d27229cdfec462f043ae21cbeb80545874538517d35ec75fc4462e5d28faf",
+  "inputs": {
+    "ddpm_100.npz": "541d49cdf92418022475c6f8d4c43190c9ea0422c4411163820013cbe95208a2",
+    "split.npz": "d1bdc08e86b4e24a68eeed50395be9078271d3c95cd851afa91c108130ce211b",
+    "scheduler_config.json": "da5d9d26605d2aab854e8f2f2b26d3a407618de17b948bdb7d3846fb0561c7d3",
+    "config.json": "49579448cd5728fb83f14186de12464eee143d2f5dccb11b8e13744d712eae9d",
+    "generate.py": "b368f98171484262702ff793813710c9809eed9d26dba274783e5095689813db",
+    "intervene.py": "e1a900f2e8984c6c909471f55f090addcca867ad996e7c36b8657539213cb7bb",
+    "\u56fa\u5b9a\u65b9\u6848.md": "80972be0b8c07d353d6a803e66f4cc4bbf185276bc7d7f7fe01c9442d001aaa0"
+  },
+  "device": "mps",
+  "dtype": "torch.float16",
+  "torch": "2.14.1",
+  "diffusers": "0.43.0",
+  "remaining_steps": [
+    140,
+    120,
+    100,
+    80,
+    60,
+    40,
+    20,
+    0
+  ],
+  "window": [
+    140,
+    120,
+    100,
+    80
+  ],
+  "native_shape": [
+    256,
+    16,
+    16
+  ],
+  "forward_counts_per_t": {
+    "140": 48,
+    "120": 48,
+    "100": 48,
+    "80": 48
+  },
+  "noise_state_sha256_after_each_step": [
+    "31e8a8674d97c314ed56e28678b1a7347491cf71736d7da74cf1f56adb71bb1c",
+    "e47335b30fffa42b5c9b2bb543f6dcafd9750b93031c18345834f9ac6b4a6b3c",
+    "fbd072695ae690f47c63115cf8b52fc623389efc09b2964f2afad8e3bf9293cc",
+    "48c03b8aa5dcdfa107fff973fcba89cd8c97ee48cd19303a7c077921549ea8fc",
+    "84bee9724514663dcc74e9a4f5a9e65727b5c4b75cea7e0c395a8aa43ef65b3c",
+    "642d73488fe2a93d8d19fff8e8b0b8c208d9436a59672a610954cff6f58ae5d6",
+    "049d559906b034e3b7c37cec5d67099f3a8f4411707c3324e0928887a4b1bec0",
+    "049d559906b034e3b7c37cec5d67099f3a8f4411707c3324e0928887a4b1bec0"
+  ],
+  "direction_l2": [
+    130.67288208007812,
+    130.6728973388672,
+    130.6728973388672,
+    130.67288208007812
+  ],
+  "zero_equals_baseline": true
+}

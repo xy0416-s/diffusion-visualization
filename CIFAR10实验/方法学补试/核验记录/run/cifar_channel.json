@@ -1,0 +1,15 @@
+{
+  "command": [
+    "CIFAR10实验/.venv/bin/python",
+    "channel_control.py",
+    "--verify"
+  ],
+  "coverage": "matched-channel control, 36 conditions",
+  "elapsed_seconds": 1.881,
+  "kind": "saved_predictions_statistics",
+  "log_sha256": "efe0320d33bf139e1475a46c3631d68fc5c3122b36fbf493aa5686b9be5c6c6c",
+  "name": "cifar_channel",
+  "returncode": 0,
+  "start_utc": "2026-12-08T16:13:43.261780+00:00",
+  "workdir": "CIFAR10实验/信道对照"
+}

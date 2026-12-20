@@ -1,0 +1,17 @@
+{
+  "results": {
+    "features.npz": "3bc5b44abe6f688c1b674c19a6e11ba57bd1b97a89005bc9e5146b7b26351157",
+    "dataset.npz": "7367964743279b917bc2206f880481abdf8fcc03d4b38cc1e50e385237e5f1e8",
+    "tsne_script_sha256": "ae493637cd2b4109d20cceae8e788027f3bbfd553ef321b6be4174f2ee311823"
+  },
+  "pilot_run_3500": {
+    "features.npz": "6c87c72576b2bf4d504e3121883ac41c1342ca9cab46a1aba189050efaca176d",
+    "dataset.npz": "7367964743279b917bc2206f880481abdf8fcc03d4b38cc1e50e385237e5f1e8",
+    "tsne_script_sha256": "ae493637cd2b4109d20cceae8e788027f3bbfd553ef321b6be4174f2ee311823"
+  },
+  "跨检查点复核": {
+    "raw.npz": "50242a8fffbe33e61e1a60b715458b43c06e706d2f8a7a18a7aa22c4646bc251",
+    "train.py": "518d5f41331f6bf144fd8fa6205547b2425944406ebf719a80a0e9dcf06b6bb9",
+    "replicate.py": "0c8c4e0ced0b75043af2887b3e51bd4339ae47be5ad753fc98f24254e0443288"
+  }
+}
