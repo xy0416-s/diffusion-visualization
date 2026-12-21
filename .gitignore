@@ -58,3 +58,6 @@ __pycache__/
 /CIFAR10实验/方法学补试/无关属性方向/direction.npz
 /样例实验/*/features.npz
 /样例实验/盲评/评阅材料/
+
+# Locally redrawn figures
+/可视化/输出/

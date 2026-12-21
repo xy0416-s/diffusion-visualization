@@ -18,13 +18,11 @@
 - **图 03**取自[四时刻分叉统计](../../CIFAR10实验/方法学补试/配对统计/branching.csv)中的 `resnet56` 行。图上各点为 `excess`，即同一轨迹内的同类率减去该时刻跨轨迹的机会同类率。[早晚配对差](../../CIFAR10实验/方法学补试/配对统计/branch_contrast.csv)另按同一批轨迹计算。
 - **图 04**依次取自[未筛选主检验](../../CIFAR10实验/采样器复核/生成干预/contrasts.csv)、[首次富集](../../CIFAR10实验/采样器复核/目标富集/metrics.json)、[独立重复](../../CIFAR10实验/方法学补试/干预独立重复/metrics.json)和[同批亮度对照](../../CIFAR10实验/方法学补试/无关属性方向/metrics.json)。比较均采用一倍剂量。最后两行复用同一批 64 条轨迹，不能合并计数或当作两次独立重复。评分变化差也不能解释为图像翻类的比例。
 
-## 本机重绘
+## 从存档重画
 
-在项目根目录运行下列命令。[投影脚本](build_projection.py)读取归档坐标，[定量图脚本](build_results.py)读取实验数表。两个脚本都支持 `--out` 指定输出目录。SciPilot 安装在其他位置时可设置 `SCIPILOT_FIGURE_SKILL`。
+[可视化指南](../../可视化/README.md)集中说明了七种图的坐标、取数和导出方法。图 01 由[投影脚本](../../可视化/build_projection.py)读取共享 UMAP 坐标，图 02–04 由[统计图脚本](../../可视化/build_results.py)读取实验数表。以下命令从仓库根目录执行，重绘文件写到 `可视化/输出/`，不会改写本目录的定稿。字体和排版可能与定稿略有不同。
 
-```sh
-PY="$HOME/.codex/skill-envs/research-tools/bin/python"
-OUT="$(mktemp -d)"
-"$PY" 对外材料/展示图/build_projection.py --out "$OUT"
-"$PY" 对外材料/展示图/build_results.py --out "$OUT"
+```bash
+python3 -m pip install -r 可视化/requirements.txt
+python3 可视化/draw.py --figure umap readout branching intervention --format png svg pdf
 ```
