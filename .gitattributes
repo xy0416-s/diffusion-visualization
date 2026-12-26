@@ -11,5 +11,5 @@
 
 # Keep exported figures, bundled presentations and historical logs intact.
 *.svg -text -diff linguist-generated=true
-/report/*.html -text -diff linguist-generated=true
+*.html -text -diff linguist-generated=true
 *.log -text -whitespace

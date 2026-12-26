@@ -9,7 +9,7 @@ from matplotlib.colors import LinearSegmentedColormap, Normalize
 from matplotlib.figure import Figure
 from matplotlib.lines import Line2D
 
-DATA = Path(__file__).resolve().parents[1] / "CIFAR10实验"
+DATA = Path(__file__).resolve().parents[1] / "实验/CIFAR10实验"
 SUP = DATA / "方法学补试"
 SAMPLER = DATA / "采样器复核"
 SIZE = (9, 5.6)

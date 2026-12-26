@@ -21,20 +21,24 @@ __pycache__/
 .ruff_cache/
 .mypy_cache/
 
+# Older checkouts can still have untracked data, weights and ratings here.
+/CIFAR10实验/
+/样例实验/
+
 # Keep decoding keys, hidden sampling seeds and returned rating forms local.
 仅汇总者/
-/CIFAR10实验/方法学补试/人工盲评/*评分*.csv
-/样例实验/盲评/*.csv
+/实验/CIFAR10实验/方法学补试/人工盲评/*评分*.csv
+/实验/样例实验/盲评/*.csv
 
 # External data, links and pixel-level caches
-/CIFAR10实验/data/cifar-10*
-/CIFAR10实验/data/*.tar.gz
-/CIFAR10实验/data/*.zip
-/CIFAR10实验/data/*.bin
-/CIFAR10实验/results/ddpm_*.npz
+/实验/CIFAR10实验/data/cifar-10*
+/实验/CIFAR10实验/data/*.tar.gz
+/实验/CIFAR10实验/data/*.zip
+/实验/CIFAR10实验/data/*.bin
+/实验/CIFAR10实验/results/ddpm_*.npz
 /演示/演示数据/前向加噪两张测试图.npz
-/样例实验/*/dataset.npz
-/样例实验/*/00_dataset.png
+/实验/样例实验/*/dataset.npz
+/实验/样例实验/*/00_dataset.png
 
 # Downloaded weights and locally trained checkpoints
 *.pt
@@ -42,22 +46,22 @@ __pycache__/
 *.ckpt
 *.safetensors
 *.joblib
-/CIFAR10实验/方法学补试/CIFAR第二检查点/model/second.bin
+/实验/CIFAR10实验/方法学补试/CIFAR第二检查点/model/second.bin
 
 # Only ignore rebuildable arrays. Other NPZ files contain experimental results.
-/CIFAR10实验/results/AE.npz
-/CIFAR10实验/results/VAE.npz
-/CIFAR10实验/results/features64.npz
-/CIFAR10实验/延长训练对照/AE.npz
-/CIFAR10实验/延长训练对照/VAE.npz
-/CIFAR10实验/阴性对照/random64.npz
-/CIFAR10实验/笔记改进/跨步复核/up_0_*.npz
-/CIFAR10实验/笔记改进/反向分叉/roots_t140.npz
-/CIFAR10实验/采样器复核/分叉与采样/roots_t480.npz
-/CIFAR10实验/方法学补试/CIFAR第二检查点/features.npz
-/CIFAR10实验/方法学补试/无关属性方向/direction.npz
-/样例实验/*/features.npz
-/样例实验/盲评/评阅材料/
+/实验/CIFAR10实验/results/AE.npz
+/实验/CIFAR10实验/results/VAE.npz
+/实验/CIFAR10实验/results/features64.npz
+/实验/CIFAR10实验/延长训练对照/AE.npz
+/实验/CIFAR10实验/延长训练对照/VAE.npz
+/实验/CIFAR10实验/阴性对照/random64.npz
+/实验/CIFAR10实验/笔记改进/跨步复核/up_0_*.npz
+/实验/CIFAR10实验/笔记改进/反向分叉/roots_t140.npz
+/实验/CIFAR10实验/采样器复核/分叉与采样/roots_t480.npz
+/实验/CIFAR10实验/方法学补试/CIFAR第二检查点/features.npz
+/实验/CIFAR10实验/方法学补试/无关属性方向/direction.npz
+/实验/样例实验/*/features.npz
+/实验/样例实验/盲评/评阅材料/
 
 # Locally redrawn figures
 /可视化/输出/

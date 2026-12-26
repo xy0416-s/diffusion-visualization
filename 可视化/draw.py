@@ -62,7 +62,7 @@ def main():
     args = parser.parse_args()
     configure_style(args.font)
     out = args.out.expanduser().resolve()
-    if out in (HERE / "示例", HERE.parent / "对外材料/展示图", HERE.parent / "演示/配图"):
+    if out in (HERE / "图集", HERE.parent / "演示/配图"):
         parser.error("请选择单独的输出目录，以免覆盖已发布的图片。")
     out.mkdir(parents=True, exist_ok=True)
     # Finish each export before replacing an earlier rendering. Never follow a file link.

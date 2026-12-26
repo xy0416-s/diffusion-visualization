@@ -11,8 +11,8 @@ import numpy as np
 
 
 ROOT = Path(__file__).resolve().parents[1]
-ARCHIVE = ROOT / "CIFAR10实验/笔记改进/共享坐标"
-APPENDIX = ROOT / "report/源稿/插图/特征投影"
+ARCHIVE = ROOT / "实验/CIFAR10实验/笔记改进/共享坐标"
+APPENDIX = ROOT / "文档/研究报告/源稿/插图/特征投影"
 INK, MUTED, LIGHT = "#182A38", "#445E70", "#DDE5EB"
 CLASSES = ("飞机", "汽车", "鸟", "猫", "鹿", "狗", "蛙", "马", "船", "卡车")
 COLORS = ("#0072B2", "#D48C00", "#5EAB9C", "#A64985", "#8B64C2",
